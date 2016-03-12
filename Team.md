@@ -6,6 +6,6 @@ Gitter, WhatsApp, Meetings.
 
 ### **Variance:** 
 
-### **The Client: **
+### **The Client:**
 
 ### **Principles:**
