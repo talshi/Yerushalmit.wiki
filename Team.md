@@ -2,7 +2,9 @@
 talshi, guybi, gabrielaes, stavdv, AlumaK .
 
 ### **Communication**
-Gitter, WhatsApp, Meetings.
+* Gitter
+* WhatsApp
+* Meetings
 
 ### **Variance** 
 
