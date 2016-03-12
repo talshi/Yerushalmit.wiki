@@ -4,7 +4,7 @@ talshi, guybi, gabrielaes, stavdv, AlumaK .
 ### **Communication**
 * Gitter
 * WhatsApp
-* Meetings
+* Weekly Meetings
 
 ### **Variance** 
 
