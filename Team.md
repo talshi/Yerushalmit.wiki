@@ -1,5 +1,9 @@
-### talshi
-### guybi
-### gabrielaes
-### stavdv
-### AlumaK
+### The Crew: talshi, guybi, gabrielaes, stavdv, AlumaK .
+
+### Communication: Gitter, WhatsApp, Meetings.
+
+### Variance: 
+
+### The Client: 
+
+### Principles:
