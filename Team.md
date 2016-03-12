@@ -1,7 +1,8 @@
 ### **The Crew:** 
 talshi, guybi, gabrielaes, stavdv, AlumaK .
 
-### **Communication:** Gitter, WhatsApp, Meetings.
+### **Communication:**
+Gitter, WhatsApp, Meetings.
 
 ### **Variance:** 
 
