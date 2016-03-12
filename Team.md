@@ -9,7 +9,7 @@ Gitter, WhatsApp, Meetings.
 ### **The Client:**
 
 ### **Principles:**
-* Shorten workplans
-* Create interdependence
-* Personal responsibility
-* Striving for excellence
+* Shorten workplans.
+* Create interdependence.
+* Personal responsibility.
+* Striving for excellence.
