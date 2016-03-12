@@ -1,4 +1,4 @@
-### Development Method:
+### Development Method & Technology
 [mean.io](http://mean.io) web development.
 * [mongoDB](https://www.mongodb.org)
 * [express.js](http://expressjs.com)
@@ -15,7 +15,7 @@
 * Divide the project to small sub-projects (as modules).
 * Subscription a team leader.
 
-### Risk management
+### Risk Management
 
 | Risk | Result | Suggested Solution |
 | ---- | ------ | ------------------ |
@@ -24,3 +24,13 @@
 | Wrong estimation of system size | Confusion of team and postpone date of completion of the project. | Setting up a SRS document and the start of practice after understanding system requirements in-depth. |
 | Lack of punctuality | Postpone date of completion of the project. | Prioritizing the customer requirements. Assigning one team member to be team leader. |
 | Unfamiliarity of the team with Development Tools | Postpone date of completion of the project, team Substitution  | Distribution of tasks when all team members know to do their task and aware of the development tools he will use. |
+
+### Development Environment
+* [Git](https://git-scm.com) for version controlling.
+* [Brackets](http://brackets.io) for editing code.
+* Azure for distribution of the web app.
+
+### Code Rules
+Undetermined.
+
+### System Diagram
