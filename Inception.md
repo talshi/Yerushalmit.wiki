@@ -9,3 +9,8 @@
 * Using the system without any knowledge with programming languages.
 * Easy to use UI.
 * Support CMS (Control Managemnet System)
+
+### Initial Planning
+* System Design.
+* Divide the project to small sub-projects (as modules).
+* Subscription a team leader.
