@@ -28,7 +28,7 @@
 ### Development Environment
 * [Git](https://git-scm.com) for version controlling.
 * [Brackets](http://brackets.io) for editing code.
-* Azure for distribution of the web app.
+* [Azure](https://azure.microsoft.com) for distribution of the web app.
 
 ### Code Rules
 Undetermined.
