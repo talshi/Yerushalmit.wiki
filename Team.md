@@ -1,14 +1,14 @@
-### **The Crew:** 
+### **The Crew** 
 talshi, guybi, gabrielaes, stavdv, AlumaK .
 
-### **Communication:**
+### **Communication**
 Gitter, WhatsApp, Meetings.
 
-### **Variance:** 
+### **Variance** 
 
-### **The Client:**
+### **The Client**
 
-### **Principles:**
+### **Principles**
 * Shorten workplans.
 * Create interdependence.
 * Personal responsibility.
