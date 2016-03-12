@@ -1,2 +1,2 @@
 ### Development Method:
-mean.io web development
+[mean.io](http://mean.io) web development
