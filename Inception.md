@@ -14,3 +14,13 @@
 * System Design.
 * Divide the project to small sub-projects (as modules).
 * Subscription a team leader.
+
+### Risk management
+
+| Risk | Result | Suggested Solution |
+| ---- | ------ | ------------------ |
+| Changing Requirements Customer | Extension of time preparing a project. | Dealing in this case is to try to set up cooperation and coordination with customer expectations. |
+| Team Substitution | Central personality can leave The project pose to a significant risk. | Not to gather all information at one member. |
+| Wrong estimation of system size | Confusion of team and postpone date of completion of the project. | Setting up a SRS document and the start of practice after understanding system requirements in-depth. |
+| Lack of punctuality | Postpone date of completion of the project. | Prioritizing the customer requirements. Assigning one team member to be team leader. |
+| Unfamiliarity of the team with Development Tools | Postpone date of completion of the project, team Substitution  | Distribution of tasks when all team members know to do their task and aware of the development tools he will use. |
