@@ -2,4 +2,4 @@
 
 Welcome to the Jerusalem Organization Wiki!
 
-You will find here all the information about the organization, inculding user manual for the system.
+You will find here all the information about the organization, inculding [user manual](https://github.com/talshi/jerorg/wiki/User-Manual) for the system.
