@@ -39,6 +39,12 @@ After writing the SRS file, we will know better and be sure about the tools we w
 * [Brackets](http://brackets.io) for editing code.
 * [Azure](https://azure.microsoft.com) for distribution of the web app.
 
+### Distribution
+google app engine.
+
+### Sharing
+git/github
+
 ### Code Rules
 Undetermined.
 
