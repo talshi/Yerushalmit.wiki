@@ -40,7 +40,7 @@ After writing the SRS file, we will know better and be sure about the tools we w
 * [Azure](https://azure.microsoft.com) for distribution of the web app.
 
 ### Distribution
-google app engine.
+Azure.
 
 ### Sharing
 git/github.
