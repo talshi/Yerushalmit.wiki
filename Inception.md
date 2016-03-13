@@ -43,7 +43,7 @@ After writing the SRS file, we will know better and be sure about the tools we w
 google app engine.
 
 ### Sharing
-git/github
+git/github.
 
 ### Code Rules
 Undetermined.
