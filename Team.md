@@ -1,4 +1,4 @@
-### **The Crew** 
+### **The Team** 
 talshi, guybi, gabrielaes, stavdv, AlumaK .
 
 ### **Communication**
