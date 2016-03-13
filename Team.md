@@ -18,6 +18,7 @@ The site will lead more visitors, donors and volunteers, and thus would increase
 ### **Stakeholders**
 * Contributors
 * Volunteers
+* Activists
 * Organization members 
 
 ### **Principles**
