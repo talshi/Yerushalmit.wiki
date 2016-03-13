@@ -49,4 +49,4 @@ git/github.
 Undetermined.
 
 ### System Diagram
-In Construction.
+![](https://github.com/talshi/jerorg/blob/master/UML%20-%20use%20case.JPG?raw=true)
