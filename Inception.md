@@ -5,6 +5,10 @@
 * [angular.js](https://angularjs.org)
 * [node.js](https://nodejs.org)
 
+#### Note:
+The development tools may change. It depends on the organization's demands.
+After writing the SRS file, we will know better and be sure about the tools we will use.
+
 ### System Propreties
 * Using the system without any knowledge with programming languages.
 * Easy to use UI.
