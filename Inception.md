@@ -15,9 +15,9 @@ After writing the SRS file, we will know better and be sure about the tools we w
 * Support CMS (Control Managemnet System)
 
 ### Initial Planning
-* Cooparation between the team members.
+* Cooperation between the team members.
 * Coordinating expectation with the organization members.
-* Learning about the organization activities and vision.
+* Learning about the organization vision and activities.
 * Writing SRS (Software Requirements Specifications).
 * System Design.
 * Divide the project to small sub-projects (as modules).
