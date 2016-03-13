@@ -15,6 +15,11 @@ The organization team does not know how to use the site, and how to add events a
 Our proposal will enable the organization to update the site easily without any knowledge with web development programming languages.
 The site will lead more visitors, donors and volunteers, and thus would increase the number of people who know the organization and its activists.
 
+### **Stakeholders**
+* Contributors
+* Volunteers
+* Organization members 
+
 ### **Principles**
 * Shorten workplans.
 * Create interdependence.
