@@ -1,9 +1,11 @@
 ### Development Method & Technology
-[mean.io](http://mean.io) web development.
-* [mongoDB](https://www.mongodb.org)
-* [express.js](http://expressjs.com)
-* [angular.js](https://angularjs.org)
-* [node.js](https://nodejs.org)
+1. [Wordpress](https://wordpress.com)
+
+2. [mean.io](http://mean.io) Web Development.
+   * [mongoDB](https://www.mongodb.org)
+   * [express.js](http://expressjs.com)
+   * [angular.js](https://angularjs.org)
+   * [node.js](https://nodejs.org)
 
 #### Note:
 The development tools may change. It depends on the organization's demands.
