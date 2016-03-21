@@ -6,7 +6,9 @@
 
 ##Related Documentation
 
-* <a Risk Management></a>
+* Risk Management
+***
+
 * user manual
 * SDS Review Summary
 
