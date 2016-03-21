@@ -6,7 +6,7 @@
 
 ##Related Documentation
 
-* [Risk Management](http://ynet.co.il/)
+* Risk Management
 * user manual
 * SDS Review Summary
 
