@@ -1,1 +1,1 @@
-[SRS Document](https://github.com/talshi/jerorg/raw/master/project3-srs-submission-jerorg.docx)
+[SRS Document](https://github.com/talshi/Yerushalmit/raw/master/Doc/project3-srs-submission-yerushalmit.pdf)
