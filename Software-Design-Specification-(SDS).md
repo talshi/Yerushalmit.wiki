@@ -19,10 +19,6 @@ Finally, it is the “how will we do it” part after we wrote the “what will 
 |Manage activities |Medium|Implement a management page with deletion/editing activities.|
 ##Introduction Document Goals
 
-###Main Product Features & Capabilities
-
-##Related Documentation
-
 * [Risk Management](http://)
 * [user manual](http://)
 * [SDS Review Summary](http://)
