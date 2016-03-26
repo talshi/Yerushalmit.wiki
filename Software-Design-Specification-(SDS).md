@@ -1,9 +1,19 @@
 #SDS - Software Design Specification
+
+##Introduction Document Goals
+
 This document serves us as a documentation and a guideline of implementation of our project.
 Diagrams attached to this document provide analytic design of each part of the whole system and connecting all the diagrams constitutes the architecture of the system.
 It supplies a snapshot of the intended system from multiple points of view.
 Finally, it is the “how will we do it” part after we wrote the “what will we do” part, which is the SRS.
 
+##Main Product Features & Capabilities
+
+| Tables        | Risk Level if not implemented | Capability Description|
+| ------------- |:-------------:| -----:|
+| Add an image      | Critical  | Convert an image to a map|
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 ##Introduction Document Goals
 
 ###Main Product Features & Capabilities
