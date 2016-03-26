@@ -15,7 +15,7 @@
 ##Deployment Diagrams
 
 ##CRC Cards & Class Diagrams
-
+[sequence-diagram](https://github.com/talshi/Yerushalmit/wiki/sequence-diagram)
 ##Behaviour : Sequence and/or State Diagrams
 
 ##Persistence
