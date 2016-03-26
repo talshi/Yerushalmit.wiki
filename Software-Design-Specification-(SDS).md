@@ -1,6 +1,8 @@
 #SDS - Software Design Specification
 This document serves us as a documentation and a guideline of implementation of our project.
 Diagrams attached to this document provide analytic design of each part of the whole system and connecting all the diagrams constitutes the architecture of the system.
+It supplies a snapshot of the intended system from multiple points of view.
+Finally, it is the “how will we do it” part after we wrote the “what will we do” part, which is the SRS.
 
 ##Introduction Document Goals
 
