@@ -12,8 +12,11 @@ Finally, it is the “how will we do it” part after we wrote the “what will 
 | Tables        | Risk Level if not implemented | Capability Description|
 | ------------- |:-------------:| -----:|
 | Add an image      | Critical  | Convert an image to a map|
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Add a new marker to the map      | Critical       |   Marker will indicate an activity |
+| Edit activity information (name, date, etc) | Critical      |    Know the activity’s information and the ability to classify the activities |
+| Delete a marker| Critical |Manage old and irrelevant activities |
+|Sort  activities by category | Medium | Show the relevant activities only|
+|Manage activities |Medium|Implement a management page with deletion/editing activities.|
 ##Introduction Document Goals
 
 ###Main Product Features & Capabilities
