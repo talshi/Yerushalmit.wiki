@@ -1,1 +1,1 @@
-![](https://github.com/talshi/Yerushalmit/issues/5)
+asf
