@@ -10,7 +10,7 @@ Finally, it is the “how will we do it” part after we wrote the “what will 
 ##Main Product Features & Capabilities
 
 |Capability| Risk Level if not implemented|Capability Description|
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:|:-----:|
 | Add an image      | Critical  | Convert an image to a map|
 | Add a new marker to the map      | Critical       |   Marker will indicate an activity |
 | Edit activity information (name, date, etc) | Critical      |    Know the activity’s information and the ability to classify the activities |
