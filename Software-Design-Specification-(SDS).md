@@ -17,18 +17,25 @@ Finally, it is the “how will we do it” part after we wrote the “what will 
 | Delete a marker| Critical |Manage old and irrelevant activities |
 |Sort  activities by category | Medium | Show the relevant activities only|
 |Manage activities |Medium|Implement a management page with deletion/editing activities.|
-##Introduction Document Goals
+
+## 3. Introduction Document Goals
 
 * [Risk Management](http://)
 * [user manual](http://)
 * [SDS Review Summary](http://)
 
-#UML Modeling
-
-##[Deployment Diagrams](https://github.com/talshi/Yerushalmit/wiki/UML-Modeling)
+## 4. [Deployment Diagrams](https://github.com/talshi/Yerushalmit/wiki/UML-Modeling)
 The deployment diagram describe the hardware devices and software that our program is based upon.
 
-##CRC Cards & Class Diagrams
+## 5. CRC Cards & Class Diagrams
+
+# Activity
+|Responsibilities|Collaborators|
+| ------------- |:-------------:|:-----|
+|Know details about the activity|Category|
+|Know its category|Category|
+|Edit activity||
+|Does the activity is shown on map?|Category|
 
 ##Behaviour : Sequence and/or State Diagrams
 
