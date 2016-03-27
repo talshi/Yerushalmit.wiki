@@ -72,4 +72,17 @@ plugin data might be stored in different way, e.g in file as JSON/XML data. The 
 
 ## 8. [User Manual](https://github.com/talshi/Yerushalmit/wiki/User-Manual)
 
-## 9. Initial Test Plan (optional)
+## 9. Initial Test Plan
+* Wordpress Test Plan
+  * Wordpress is an external system, which has its own updates and upgrades.
+  * Therefore, this unit will not be tested in depth.
+  * However, trivial checks will be tested. e.g create new page/edit existing page/delete page or add any kind of content.
+* Plugin Test Plan
+  * Installation test.
+  * Management setting test.
+    * Add a picture test (and a non-image file).
+    * Add markers to map with all information required. Check they saved to database.
+    * Delete markers from map. 
+    * Edit markers.
+  * Using plugin test.
+    * Open markers and check the information is valid. It should open a bubble with all the information (Google Maps style).
