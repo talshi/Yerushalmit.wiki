@@ -70,6 +70,15 @@ plugin data might be stored in different way, e.g in file as JSON/XML data. The 
   * As already said, the plugin based on wordpress, therefore it will be also responsive.
 
 ## 7. Risks Management
+| Risk | Explanation | Severity | Probability | Lowering the risk | Competing |
+| ---- | ----------- | -------- | ----------- | ----------------- | --------- |
+|      |             |          |             |                   |           |
+|      |             |          |             |                   |           |
+|      |             |          |             |                   |           |
+|      |             |          |             |                   |           |
+|      |             |          |             |                   |           |
+|      |             |          |             |                   |           |
+|      |             |          |             |                   |           |
 
 ## 8. [User Manual](https://github.com/talshi/Yerushalmit/wiki/User-Manual)
 
