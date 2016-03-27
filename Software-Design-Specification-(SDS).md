@@ -61,6 +61,6 @@ plugin data might be stored in different way, e.g in file as JSON/XML data. The 
 
 ## 7. Risks Managment
 
-## 8. User Manual
+## 8. [User Manual](https://github.com/talshi/Yerushalmit/wiki/User-Manual)
 
 ## 9. Initial Test Plan (optional)
