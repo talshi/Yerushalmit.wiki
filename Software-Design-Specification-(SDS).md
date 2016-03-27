@@ -72,13 +72,13 @@ plugin data might be stored in different way, e.g in file as JSON/XML data. The 
 ## 7. Risks Management
 | Risk | Explanation | Severity | Probability | Lowering the risk | Competing |
 | ---- | ----------- | -------- | ----------- | ----------------- | --------- |
-|      |             |          |             |                   |           |
-|      |             |          |             |                   |           |
-|      |             |          |             |                   |           |
-|      |             |          |             |                   |           |
-|      |             |          |             |                   |           |
-|      |             |          |             |                   |           |
-|      |             |          |             |                   |           |
+| Changing customer requirements. | Customer changes his requirements endangering the finish on time or the project is carried out not comply with the customer. | 1 | 3 | Increase cooperation and coordination with customer expectations,In addition, the development team will work flexibly so that any changes to the customer will be easy to carry out. | Changing the program according to the new requirements,Rewriting of some parts. |
+| Team turnover | Key personnel can leave the project to be a significant risk ending time. | 2 | 2 | Do not keep all the information for one person. | Redistribution of roles in the group. |
+| Wrong estimation of system's size. | The system is more complex and bigger than we thought initially. | 1 | 3 | Requirements document, detailed design. | Reducing customer requirements. |
+| Development tools do not meet expectations. | System that should help develop not fulfill all our expectations of them. For examples:  Wordpress. | 1 | 3 | Depth overview about the development tools. | Setting alternative development tools. | Using alternative development tools. |
+| Lack to comply times. | It will cause a delay in the project completion date. | 1 | 2 | Prioritizing the customer requirements. Revenge one staff member whose job was to analyze the progress. | Reducing customer requirements. |
+| Team is unfamiliar with development tools. | Lack of familiarity with WordPress,and with PHP language, may cause a delay at the end of the project. | 1 | 1 | Selecting a variety team. | Division to a few teams, where each team knows perform the work and unaware tools he is going to use them. cooperative learning. |
+| Technology revival. | During  development appears In the labor market a new Technology that significantly affecting  the product. | 1 | 2 | Using Wordpress - this system is very strong, many people from around the world are constantly perfecting this system would always be the best and most advanced. | ? |
 
 ## 8. [User Manual](https://github.com/talshi/Yerushalmit/wiki/User-Manual)
 
