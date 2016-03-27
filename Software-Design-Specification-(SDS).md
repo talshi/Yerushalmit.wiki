@@ -68,7 +68,8 @@ plugin data might be stored in different way, e.g in file as JSON/XML data. The 
 * Mobile compatibility / Responsive website
   * Wordpress supports mobile compatibility as default.
   * As already said, the plugin based on wordpress, therefore it will be also responsive.
-## 7. Risks Managment
+
+## 7. Risks Management
 
 ## 8. [User Manual](https://github.com/talshi/Yerushalmit/wiki/User-Manual)
 
