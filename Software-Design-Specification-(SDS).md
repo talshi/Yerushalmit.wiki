@@ -29,7 +29,7 @@ The deployment diagram describe the hardware devices and software that our progr
 
 ## 5. CRC Cards & Class Diagrams
 
-# Activity
+### Activity
 |Responsibilities|Collaborators|
 | ------------- |:-------------:|:-----|
 |Know details about the activity|Category|
