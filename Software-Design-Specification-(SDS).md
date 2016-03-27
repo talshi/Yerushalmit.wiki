@@ -29,13 +29,27 @@ The deployment diagram describe the hardware devices and software that our progr
 
 ## 5. CRC Cards & Class Diagrams
 
-### Activity
+#### Activity
 |Responsibilities|Collaborators|
 | ------------- |:-------------:|:-----|
 |Know details about the activity|Category|
 |Know its category|Category|
 |Edit activity||
 |Does the activity is shown on map?|Category|
+
+#### Mapify
+|Responsibilities|Collaborators|
+| ------------- |:-------------:|:-----|
+|Init the objects module|Map, activityList, categoryList, DBController|
+|Add new object|activityList, categoryList|
+|Remove an object |Activity, Category|
+|Get the activities depending on the category|Activity, Category|
+
+#### DBController
+|Responsibilities|Collaborators|
+| ------------- |:-------------:|:-----|
+|Get data from the DB|DB|
+|Set data in DB|DB, activity properties, Category properties, Map properties|
 
 ##Behaviour : Sequence and/or State Diagrams
 
