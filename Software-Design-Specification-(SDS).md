@@ -24,8 +24,8 @@ Finally, it is the “how will we do it” part after we wrote the “what will 
 * [SDS Review Summary](http://)
 
 #UML Modeling
-[Deployment Diagrams](https://github.com/talshi/Yerushalmit/wiki/UML-Modeling)
-##Deployment Diagrams
+
+##[Deployment Diagrams](https://github.com/talshi/Yerushalmit/wiki/UML-Modeling)
 
 ##CRC Cards & Class Diagrams
 
