@@ -58,7 +58,16 @@ Temporary information, which may be extracted from the database by sorting and c
 plugin data might be stored in different way, e.g in file as JSON/XML data. The exact way to store plugin data will be decided in the implementation stage.
 
 ## 6. Non-functional Requirements
-
+* External interfaces
+  * Mailchimp - install this plugin on the wordpress website.
+  * Donation management system - the organization uses an external donation system. The requirement is to continue use it.
+* Wordpress website based requirement
+  * All system’s components are based on wordpress, as required.
+  * Wordpress CMS provides simple management interface which does not require any knowledge in software development or programming languages.
+  * The plugin is also based on wordpress. It is installed by using wordpress’ plugin installation manager.
+* Mobile compatibility / Responsive website
+  * Wordpress supports mobile compatibility as default.
+  * As already said, the plugin based on wordpress, therefore it will be also responsive.
 ## 7. Risks Managment
 
 ## 8. [User Manual](https://github.com/talshi/Yerushalmit/wiki/User-Manual)
