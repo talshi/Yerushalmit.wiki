@@ -27,7 +27,7 @@ Finally, it is the “how will we do it” part after we wrote the “what will 
 ## 4. [Deployment Diagrams](https://github.com/talshi/Yerushalmit/wiki/UML-Modeling)
 The deployment diagram describe the hardware devices and software that our program is based upon.
 
-## 5. CRC Cards & Class Diagrams
+## 5. CRC Cards & [Class Diagrams](https://cloud.githubusercontent.com/assets/17564508/14064039/105ed488-f3f9-11e5-87d2-19c24474500d.png)
 
 #### Activity
 |Responsibilities|Collaborators|
