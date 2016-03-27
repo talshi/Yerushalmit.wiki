@@ -1,17 +1,11 @@
 # SDS - Software Design Specification
 
-## 1. Introduction Document Goals
+## 1. Introduction Document Goals & Capabilities
 
 This document serves us as a documentation and a guideline of implementation of our project.
 Diagrams attached to this document provide analytic design of each part of the whole system and connecting all the diagrams constitutes the architecture of the system.
 It supplies a snapshot of the intended system from multiple points of view.
-Finally, it is the “how will we do it” part after we wrote the “what will we do” part, which is the SRS.
-
-* [Risk Management](http://)
-* [user manual](http://)
-* [SDS Review Summary](http://)
-
-## 2. Main Product Features & Capabilities
+Finally, it is the “how will we do it” part after we wrote the “what will we do” part, which is the SRS. 
 
 |Capability| Risk Level if not implemented|Capability Description|
 | ------------- |:-------------:|:-----|
@@ -22,10 +16,10 @@ Finally, it is the “how will we do it” part after we wrote the “what will 
 |Sort  activities by category | Medium | Show the relevant activities only|
 |Manage activities |Medium|Implement a management page with deletion/editing activities.|
 
-## 3. [Deployment Diagrams](https://github.com/talshi/Yerushalmit/wiki/UML-Modeling)
+## 2. [Deployment Diagrams](https://github.com/talshi/Yerushalmit/wiki/UML-Modeling)
 The deployment diagram describe the hardware devices and software that our program is based upon.
 
-## 4. CRC Cards & [Class Diagrams](https://github.com/talshi/Yerushalmit/wiki/Class-Diagrams)
+## 3. CRC Cards & [Class Diagrams](https://github.com/talshi/Yerushalmit/wiki/Class-Diagrams)
 
 #### Activity
 |Responsibilities|Collaborators|
@@ -49,9 +43,9 @@ The deployment diagram describe the hardware devices and software that our progr
 |Get data from the DB|DB|
 |Set data in DB|DB, activity properties, Category properties, Map properties|
 
-## 5. [Sequence Diagram](https://github.com/talshi/Yerushalmit/wiki/sequence-diagram)
+## 4. [Sequence Diagram](https://github.com/talshi/Yerushalmit/wiki/sequence-diagram)
 
-## 6. Persistence
+## 5. Persistence
 
 #### Website:
 The website based on wordpress, therefore it is based on wordpress database. All pages, content and any kind of data in website will be stored in our own wordpress database.
@@ -63,6 +57,10 @@ Temporary information, which may be extracted from the database by sorting and c
 ###### Note:
 plugin data might be stored in different way, e.g in file as JSON/XML data. The exact way to store plugin data will be decided in the implementation stage.
 
-## 7. Non-functional Requirements
+## 6. Non-functional Requirements
 
-## 8. Initial Test Plan (optional)
+## 7. Risks Managment
+
+## 8. User Manual
+
+## 9. Initial Test Plan (optional)
