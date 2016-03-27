@@ -1,13 +1,13 @@
 #SDS - Software Design Specification
 
-##Introduction Document Goals
+1. ##Introduction Document Goals
 
 This document serves us as a documentation and a guideline of implementation of our project.
 Diagrams attached to this document provide analytic design of each part of the whole system and connecting all the diagrams constitutes the architecture of the system.
 It supplies a snapshot of the intended system from multiple points of view.
 Finally, it is the “how will we do it” part after we wrote the “what will we do” part, which is the SRS.
 
-##Main Product Features & Capabilities
+2. ##Main Product Features & Capabilities
 
 |Capability| Risk Level if not implemented|Capability Description|
 | ------------- |:-------------:|:-----|
@@ -26,6 +26,7 @@ Finally, it is the “how will we do it” part after we wrote the “what will 
 #UML Modeling
 
 ##[Deployment Diagrams](https://github.com/talshi/Yerushalmit/wiki/UML-Modeling)
+The deployment diagram describe the hardware devices and software that our program is based upon.
 
 ##CRC Cards & Class Diagrams
 
