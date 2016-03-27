@@ -44,7 +44,7 @@ The deployment diagram describe the hardware devices and software that our progr
 |Set data in DB|DB, activity properties, Category properties, Map properties|
 
 ## 4. [Sequence Diagram](https://github.com/talshi/Yerushalmit/wiki/sequence-diagram)
-
+![seq diagram](https://raw.githubusercontent.com/talshi/Yerushalmit/master/UML/seq.jpg)
 ## 5. Persistence
 
 #### Website:
