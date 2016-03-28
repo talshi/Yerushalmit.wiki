@@ -22,7 +22,13 @@ On the control panel, you can see the status of the site - that some posts have 
 ###design change
 press: design:-> templates.
 You can choose to maintain design or install new design.
-###image
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/User%20Manual/4.png)
+
+###new post:
+Press: post->new post
+Content can be added to the post by date,like diary.
+The last post will be first on the posts list.
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/User%20Manual/5.png)
 
 #### Pages
 1. Add new page
