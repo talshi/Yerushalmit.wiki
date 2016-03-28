@@ -7,7 +7,7 @@ The manual concentrates on using the plugin, but there are also some content abo
 The site can be managed easily, and without the help of a programmer.
 To get the management page, write the address: http://your-web-address/wp-admin/
 For example:
-###image
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/User%20Manual/1.png)
 
 After inserting the address, reach the login page.
 ###image 
