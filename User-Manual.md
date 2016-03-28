@@ -4,6 +4,24 @@ This manual will help you to use the Yerusalmit system. The system is mainly bas
 The manual concentrates on using the plugin, but there are also some content about using the CMS of wordpress.
 
 ### Wordpress
+The site can be managed easily, and without the help of a programmer.
+To get the management page, write the address: http://your-web-address/wp-admin/
+For example:
+###image
+
+After inserting the address, reach the login page.
+###image 
+Insert the username and password you gave programmers.
+
+###Administrator Control Panel.
+On the control panel, you can see the status of the site - that some posts have a website, how many pages on the site, etc
+###image
+
+###design change
+press: design:-> templates.
+You can choose to maintain design or install new design.
+###image
+
 #### Pages
 1. Add new page
 
