@@ -10,7 +10,9 @@ For example:
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/User%20Manual/1.png)
 
 After inserting the address, reach the login page.
+
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/f35254381cbbc35ff4667e916d00caddb7439800/User%20Manual/2.png)
+
 Insert the username and password you gave programmers.
 
 ###Administrator Control Panel.
