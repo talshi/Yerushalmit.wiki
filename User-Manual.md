@@ -17,7 +17,7 @@ Insert the username and password you gave programmers.
 
 ###Administrator Control Panel.
 On the control panel, you can see the status of the site - that some posts have a website, how many pages on the site, etc
-###image
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/9a97262c9350d32671aa243068d28f8f8d1bf3f4/User%20Manual/3.png)
 
 ###design change
 press: design:-> templates.
