@@ -13,7 +13,7 @@ ZFR organize the management and infrastructure aspects.
 
 ## Product Backlog 
 
-## Itearation 1:
+## Itearation 1
 
 - [ ] Construction of the first page.  
 - [ ] Menu for Plugin on WordPress.  
