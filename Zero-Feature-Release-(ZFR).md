@@ -29,7 +29,10 @@ ZFR organize the management and infrastructure aspects.
 - [ ] Accessibility Department Mapify,i.e building UI for the plug-in.
 
 ## Iteration 4
-- [ ] 
+- [ ] Building wordpress website.
+- [ ] Installation Template.
+- [ ] Installing a plug-in.
+- [ ] Tests.
 
 ## Bug Report
 
