@@ -1,4 +1,6 @@
 ## Overview
+This document defines the manner required for further development.
+ZFR organize the management and infrastructure aspects.
 
 ## Milestones
 * Iteration 0 - ZFR
