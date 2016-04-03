@@ -9,7 +9,7 @@ ZFR organize the management and infrastructure aspects.
 * Iteration 3
 * Iteration 4
 
-## Issues
+## [Issues](https://github.com/talshi/Yerushalmit/issues)
 
 ## Product Backlog 
 
