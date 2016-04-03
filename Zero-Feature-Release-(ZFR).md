@@ -40,4 +40,4 @@ ZFR organize the management and infrastructure aspects.
 
 ## Prototype
 The files of the plugin exists in [code page](https://github.com/talshi/Yerushalmit).  
-The whole prototype of the project is in [HERE]().
+The whole prototype of the project is in [HERE](https://github.com/talshi/Yerushalmit/blob/master/Doc/Prototype.pdf).
