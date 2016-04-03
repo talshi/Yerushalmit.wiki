@@ -30,7 +30,7 @@ You can choose to maintain design or install new design.
 Press: post->new post
 Content can be added to the post by date,like diary.
 The last post will be first on the posts list.
-![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/User%20Manual/5.png)
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/User%20Manual/5.png)
 
 #### Pages
 1. Add new page
