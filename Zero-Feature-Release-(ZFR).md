@@ -36,6 +36,6 @@ ZFR organize the management and infrastructure aspects.
 
 ## Bug Report
 
-[Bug Report Page](http://)
+[Bug Report Page](https://github.com/talshi/Yerushalmit/labels/bug)
 
 ## Prototype
