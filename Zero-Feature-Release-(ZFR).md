@@ -15,9 +15,9 @@ ZFR organize the management and infrastructure aspects.
 
 ## Itearation 1
 
+- [ ] Familiarity with PHP. 
 - [ ] Construction of the first page.  
 - [ ] Menu for Plugin on WordPress.  
-- [ ] Familiarity with PHP.  
 - [ ] Building the Classes: Map, Category, Activity.  
 
 ## Itearation 2
