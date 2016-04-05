@@ -30,8 +30,8 @@ ZFR organize the management and infrastructure aspects.
 
 ## Iteration 4
 - [ ] Building wordpress website.
-- [ ] Installation Template.
-- [ ] Installing a plug-in.
+- [ ] Template Installation.
+- [ ] plug-in Installing.
 - [ ] Tests.
 
 ## Bug Report
