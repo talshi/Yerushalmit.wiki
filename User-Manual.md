@@ -24,7 +24,7 @@ On the control panel, you can see the status of the site - that some posts have 
 ###design change
 press: design:-> templates.
 You can choose to maintain design or install new design.
-![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/User%20Manual/4.png)
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/User%20Manual/4.png)
 
 ###new post:
 Press: post->new post
