@@ -34,6 +34,9 @@ The last post will be first on the posts list.
 
 #### Pages
 1. Add new page
+Press: pages->new page
+Each page will be added to the main menu.
+You can set up one under the other menu page.
 
 2. Edit existing page
 
