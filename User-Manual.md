@@ -37,6 +37,7 @@ The last post will be first on the posts list.
 Press: pages->new page
 Each page will be added to the main menu.
 You can set up one under the other menu page.
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/User%20Manual/6.png)
 
 2. Edit existing page
 
