@@ -48,4 +48,17 @@ You can set up one under the other menu page.
 ### Mapify plugin
 * Install Mapify
 
+Press: plugins->install plugin->add new
+
+-image
+
+add new->upload plugin
+
+-image
+
+open or drag the plugin file .zip format, and press install now button
+
+-image  
+
+
 * Using Mapify
