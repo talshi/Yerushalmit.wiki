@@ -4,10 +4,10 @@ ZFR organize the management and infrastructure aspects.
 
 ## Milestones
 * Iteration 0 - ZFR
-* Iteration 1 - MVP
-* Iteration 2
-* Iteration 3
-* Iteration 4
+* Iteration 1 - MVP - Minimum Viable Product
+* Iteration 2 - Database and Mapify Plugin
+* Iteration 3 - Content, UI and Mapify
+* Iteration 4 - Wordpress template, Plugin installation and tests
 
 ## [Issues](https://github.com/talshi/Yerushalmit/issues)
 
