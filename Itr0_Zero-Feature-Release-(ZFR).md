@@ -26,6 +26,7 @@ ZFR organize the management and infrastructure aspects.
 - [ ] Building the manage map page.
 - [ ] Building the manage activities page.
 - [ ] Building the manage category page.
+- [ ] Classes tests
 
 ##Itearation 3 
 - [ ] Entering content.
