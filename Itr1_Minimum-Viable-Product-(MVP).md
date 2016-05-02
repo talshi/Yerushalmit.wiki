@@ -4,10 +4,10 @@
 - Menu for Plugin on WordPress.
 - Building the Classes: Map, Category, Activity.
 
-## Roles
-Scrum Master: talshi
+after this iteration team organization will have the ability to upload a photo.
 
-## Use cases
+## Roles
+The whole team
 
 ## Iteration Result
 - We all invested our time to learn and practice PHP, especially in Wordpress environment.
@@ -24,7 +24,10 @@ Everything has done for iteration 1, we are still planning the next iterations.
 It must say that changes always present, therefore it is hard to stick the plan.
 We meet frequently to cooridinate change of plan and continuing work.
 
-## Iteration Summary
+## Points Summary
+
+## Iteration Conclusion
+- [ ] Demonstration
 - [ ] To improve
 - [ ] Finished until now
 
