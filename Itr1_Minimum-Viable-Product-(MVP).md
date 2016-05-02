@@ -1,3 +1,6 @@
+##Scrum Master
+talshi
+
 ## Iteration Goal
 - Familiarity with PHP.
 - Construction of the first page.
