@@ -4,7 +4,7 @@
 - Menu for Plugin on WordPress.
 - Building the Classes: Map, Category, Activity.
 
-## roles
+## Roles
 Scrum Master: talshi
 
 ## Iteration Result
