@@ -1,7 +1,7 @@
 ##Scrum Master
 talshi
 
-## Iteration Goal
+## Iteration Goals
 - Familiarity with PHP.
 - Construction of the first page.
 - Menu for Plugin on WordPress.
