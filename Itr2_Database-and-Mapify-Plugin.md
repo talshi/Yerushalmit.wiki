@@ -1,9 +1,22 @@
 ##Scrum Master
+talshi
 
 ## Iteration Goals
+- Establishing database using MongoDB.
+- Building the Classes: DBController, ActivityList,CategoryList ו-Mapify.
+- Building the manage map page.
+- Building the manage activities page.
+- Building the manage category page.
+- Classes tests
 
 ## Iteration Result
+Not done yet.
 
 ## Team Cooperation
+As usual, we will seperate to pairs and teams for efficient work.
+Those who built the classes will continue with classes test.
+Those who built the UI will continue to build the rest pages.
+Someone will care about establishing the data base.
 
 ## Tasks Status
+On implement.
