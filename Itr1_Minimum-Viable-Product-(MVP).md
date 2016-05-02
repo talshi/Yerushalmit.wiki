@@ -22,4 +22,7 @@ We merged changes and seperated work after all teams have done.
 ## Tasks Status
 Everything has done for iteration 1, we are still planning the next iterations.
 It must say that changes always present, therefore it is hard to stick the plan.
-We meet frequently to cooridinate change of plan and continuing work. 
+We meet frequently to cooridinate change of plan and continuing work.
+
+##Iteration Summary
+ 
