@@ -24,5 +24,10 @@ Everything has done for iteration 1, we are still planning the next iterations.
 It must say that changes always present, therefore it is hard to stick the plan.
 We meet frequently to cooridinate change of plan and continuing work.
 
-##Iteration Summary
+## Iteration Summary
+- [ ] To improve
+- [ ] Finished until now
+
+## Next Iteration
+Iteration 2
  
