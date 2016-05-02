@@ -26,12 +26,12 @@ We meet frequently to cooridinate change of plan and continuing work.
 
 ## Points Summary
 
-Familiarity with PHP - 13 points
-Building the Class Activity - 10 points
-Building the Class Map - 8 points
-Building the Class Category - 8 pointes
-Upload image
-Building wordpress menu
+- Familiarity with PHP - 13 points
+- Building the Class Activity - 10 points
+- Building the Class Map - 8 points
+- Building the Class Category - 8 pointes
+- Upload image
+- Building wordpress menu
 
 Total:
 
@@ -39,6 +39,7 @@ Total:
 ## Iteration Conclusion
 - [ ] Demonstration
 - [ ] For naxt iteration
+
 image injection
 
 ## Next Iteration
