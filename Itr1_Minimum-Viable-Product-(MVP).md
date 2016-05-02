@@ -29,5 +29,5 @@ We meet frequently to cooridinate change of plan and continuing work.
 - [ ] Finished until now
 
 ## Next Iteration
-Iteration 2
+[Iteration 2](https://github.com/talshi/Yerushalmit/wiki/Itr2_Database-and-Mapify-Plugin)
  
