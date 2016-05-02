@@ -23,6 +23,9 @@ ZFR organize the management and infrastructure aspects.
 ## Itearation 2
 - [ ] Establishing database using MongoDB.
 - [ ] Building the Classes: DBController, ActivityList,CategoryList ו-Mapify.
+- [ ] Building the manage map page.
+- [ ] Building the manage activities page.
+- [ ] Building the manage category page.
 
 ##Itearation 3 
 - [ ] Entering content.
