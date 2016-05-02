@@ -7,11 +7,13 @@
 ## Roles
 Scrum Master: talshi
 
+## Use cases
+
 ## Iteration Result
 - We all invested our time to learn and practice PHP, especially in Wordpress environment.
 - The first page of the plugin has been built. The preview was uploaded to server.
 - Menu has added to Wordpress dashboard.
-- We started to build the classes, but there is still changes to do.
+- We started to build the classes(Map,Category,Activity), but there is still changes to do.
 
 ## Team Cooperation
 We splited to small teams and pairs, when one supports the other.
