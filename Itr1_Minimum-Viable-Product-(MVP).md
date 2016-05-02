@@ -4,13 +4,20 @@
 - Menu for Plugin on WordPress.
 - Building the Classes: Map, Category, Activity.
 
-## use cases
-
 ## Roles
 Scrum Master: talshi
 
 ## Iteration Result
+- We all invested our time to learn and practice PHP, especially in Wordpress environment.
+- The first page of the plugin has been built. The preview was uploaded to server.
+- Menu has added to Wordpress dashboard.
+- We started to build the classes, but there is still changes to do.
 
 ## Team Cooperation
+We splited to small teams and pairs, when one supports the other.
+We merged changes and seperated work after all teams have done.
 
 ## Tasks Status
+Everything has done for iteration 1, we are still planning the next iterations.
+It must say that changes always present, therefore it is hard to stick the plan.
+We meet frequently to cooridinate change of plan and continuing work. 
