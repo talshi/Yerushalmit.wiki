@@ -2,4 +2,4 @@
 
 Welcome to the Yerushalmit Wiki!
 
-You will find here all the information about the organization, inculding [user manual](https://github.com/talshi/Yerushalmit/wiki/User-Manual) for the system.
+You will find here all the information about the project, inculding [user manual](https://github.com/talshi/Yerushalmit/wiki/User-Manual) for the system.
