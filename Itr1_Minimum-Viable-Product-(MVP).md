@@ -38,9 +38,7 @@ Total: 60 points.
 
 ## Iteration Conclusion
 - [ ] Demonstration
-- [ ] For naxt iteration
-
-image injection
+- [ ] For next iteration
 
 ## Next Iteration
 [Iteration 2](https://github.com/talshi/Yerushalmit/wiki/Itr2_Database-and-Mapify-Plugin)
