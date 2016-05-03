@@ -13,7 +13,7 @@
 - The first page of the plugin has been built. The preview was uploaded to server.
 - Menu has added to Wordpress dashboard.
 - We started to build the classes (Map,Category,Activity), but there is still changes to do.
-[The class diagram](http://)
+[The class diagram](https://github.com/talshi/Yerushalmit/wiki/Class-Diagrams)
 
 **The main functionallity which achieved in this iteration is the ability to upload a photo by using wordpress media uploader. The organization team will can use the plugin to do that simplicity thanks to responsive and simple UI which was also built in this iteration.**
 
