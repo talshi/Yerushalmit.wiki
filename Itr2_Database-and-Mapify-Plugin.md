@@ -23,6 +23,7 @@ On implement.
 
 ## Points Summary
 
+## Iteration Conclusion
 
 ## Next Iteration
 [Iteration 3](https://github.com/talshi/Yerushalmit/wiki/Itr3_Content,-UI-and-Mapify)
