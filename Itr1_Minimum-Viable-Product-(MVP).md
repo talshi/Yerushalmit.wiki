@@ -34,8 +34,9 @@ Total: 60 points.
 
 
 ## Iteration Conclusion
-- [ ] Demonstration
-- [ ] For next iteration
+
+Demonstration:
+
 
 ## Next Iteration
 [Iteration 2](https://github.com/talshi/Yerushalmit/wiki/Itr2_Database-and-Mapify-Plugin)
