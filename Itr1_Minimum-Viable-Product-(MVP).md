@@ -36,6 +36,7 @@ Total: 60 points.
 ## Iteration Conclusion
 
 Demonstration:
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_1/ManageMap.png)
 
 
 ## Next Iteration
