@@ -30,10 +30,10 @@ We meet frequently to cooridinate change of plan and continuing work.
 - Building the Class Activity - 10 points
 - Building the Class Map - 8 points
 - Building the Class Category - 8 pointes
-- Upload image
-- Building wordpress menu
+- Upload image - 13 points
+- Building wordpress menu - 8 points
 
-Total:
+Total: 60 points.
 
 
 ## Iteration Conclusion
