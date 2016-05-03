@@ -18,25 +18,36 @@ ZFR organize the management and infrastructure aspects.
 - [ ] Familiarity with PHP. 
 - [ ] Construction of the first page.  
 - [ ] Menu for Plugin on WordPress.  
-- [ ] Building the Classes: Map, Category, Activity.  
+- [ ] Building the Classes: Map, Category, Activity.
+
+**Main functionality to achieve:** the ability to upload an image, elementary outline and menu button for plugin.
 
 ## Itearation 2
 - [ ] Establishing database using MongoDB.
-- [ ] Building the Classes: DBController, ActivityList,CategoryList ו-Mapify.
+- [ ] Building the Classes: DBController, ActivityList,CategoryList and Mapify.
 - [ ] Building the manage map page.
 - [ ] Building the manage activities page.
 - [ ] Building the manage category page.
 - [ ] Classes tests
 
+**Main functionality to achieve:** the ability to re-use image link for page injection and for 'manage activities' admin page. The organization team will be able to manage is own uploaded image, manage its activities list and categories list.
+In this iteration we hope the main functionality of the plugin will be done, meaning that the organization team will be able to do the most important operation according to the requirements. Goals which will not be done or need a fix will be postponed to the next iteration.
+
 ##Itearation 3 
 - [ ] Entering content.
-- [ ] Accessibility Department Mapify,i.e building UI for the plug-in.
+- [ ] Main UI characterization and style.
+- [ ] Complete unfinished goals from the previous iteration.
+- [ ] Fix bugs and problems.
+
+**Main functionality to achieve:** everything needs to work as required. We continue to care the UI, to achieve the organization team requirements, according to their notes. 
 
 ## Iteration 4
-- [ ] Building wordpress website.
-- [ ] Template Installation.
-- [ ] plug-in Installation.
-- [ ] Tests.
+- [ ] Building the whole wordpress website (i.e the rest of the content, other plugins the organization team require etc...)
+- [ ] Wordpress template Installation.
+- [ ] Plugin final Installation.
+- [ ] Final Tests.
+
+**Main functionality to achieve:** in this iteration the client is not supposed to see any significant changes. We will do tests to make sure that everything is working as fine. We will also do the final installations for template and plugin and upload the content to site.
 
 ## Bug Report
 
