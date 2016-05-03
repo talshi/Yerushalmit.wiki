@@ -14,3 +14,6 @@ Not done yet.
 
 ## Tasks Status
 On implement.
+
+## Next Iteration
+[Iteration 4](https://github.com/talshi/Yerushalmit/wiki/Itr4_Wordpress-template,-Plugin-installation-and-tests) 
