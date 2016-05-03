@@ -10,6 +10,8 @@
 
 ## issues
 
+## Meeting summaries
+
 ## Iteration Result
 - We all invested our time to learn and practice PHP, especially in Wordpress environment.
 - The first page of the plugin has been built. The preview was uploaded to server.
