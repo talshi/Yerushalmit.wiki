@@ -20,3 +20,6 @@ Someone will care about establishing the data base.
 
 ## Tasks Status
 On implement.
+
+## Next Iteration
+[Iteration 3](https://github.com/talshi/Yerushalmit/wiki/Itr3_Content,-UI-and-Mapify)
