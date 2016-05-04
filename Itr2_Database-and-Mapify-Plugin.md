@@ -1,6 +1,3 @@
-##Scrum Master
-talshi
-
 ## Iteration Goals
 - Establishing database using MongoDB.
 - Building the Classes: DBController, ActivityList,CategoryList ו-Mapify.
@@ -8,6 +5,8 @@ talshi
 - Building the manage activities page.
 - Building the manage category page.
 - Classes tests
+
+## Roles
 
 ## Iteration Result
 Not done yet.
