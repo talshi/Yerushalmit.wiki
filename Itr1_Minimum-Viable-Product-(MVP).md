@@ -8,7 +8,7 @@
 - Scrum Master: talshi
 - Product Owner: Yaara
 
-## Issues
+## [Issues](https://github.com/talshi/Yerushalmit/issues)
 
 ## Meeting summaries
 
