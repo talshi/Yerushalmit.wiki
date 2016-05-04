@@ -11,6 +11,7 @@
 - Product Owner: Yaara
 
 ## Issues
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_2/issues_image_1.png)
 
 ## Iteration Result
 Not done yet.
