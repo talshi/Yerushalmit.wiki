@@ -5,8 +5,8 @@
 - Building the Classes: Map, Category, Activity acoording [The class diagram](https://github.com/talshi/Yerushalmit/wiki/Class-Diagrams).
 
 ## roles
-- Scrum Master
-- Product Owner
+- Scrum Master: talshi
+- Product Owner: Yaara
 
 ## issues
 
