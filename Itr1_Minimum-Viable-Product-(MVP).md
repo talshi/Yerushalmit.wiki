@@ -4,11 +4,11 @@
 - Menu for Plugin on WordPress.
 - Building the Classes: Map, Category, Activity acoording [The class diagram](https://github.com/talshi/Yerushalmit/wiki/Class-Diagrams).
 
-## roles
+## Roles
 - Scrum Master: talshi
 - Product Owner: Yaara
 
-## issues
+## Issues
 
 ## Meeting summaries
 
