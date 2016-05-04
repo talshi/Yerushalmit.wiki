@@ -10,6 +10,8 @@
 - Scrum Master: stavdv
 - Product Owner: Yaara
 
+Issues
+
 ## Iteration Result
 Not done yet.
 
