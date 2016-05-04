@@ -7,6 +7,8 @@
 - Classes tests
 
 ## Roles
+- Scrum Master: stavdv
+- Product Owner: Yaara
 
 ## Iteration Result
 Not done yet.
