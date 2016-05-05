@@ -2,11 +2,11 @@
 - Familiarity with PHP.
 - Construction of the first page.
 - Menu for Plugin on WordPress.
-- Building the Classes: Map, Category, Activity acoording [The class diagram](https://github.com/talshi/Yerushalmit/wiki/Class-Diagrams).
+- Building the Classes: Map, Category, Activity according [The class diagram](https://github.com/talshi/Yerushalmit/wiki/Class-Diagrams).
 
 ## Roles
 - Scrum Master: talshi
-- Product Owner: Yaara
+- Product Owner: Yaara (from organization)
 
 ## [Issues](https://github.com/talshi/Yerushalmit/issues)
 
@@ -22,7 +22,7 @@
 - We all invested our time to learn and practice PHP, especially in Wordpress environment.
 - The first page of the plugin has been built. The preview was uploaded to server.
 - Menu has added to Wordpress dashboard.
-- We started to build the classes (Map,Category,Activity), but there is still changes to do.
+- We started to build the classes (Map, Category, Activity), but there are still changes to do.
 
 **The main functionallity which achieved in this iteration is the ability to upload a photo by using wordpress media uploader. The organization team will can use the plugin to do that simplicity thanks to responsive and simple UI which was also built in this iteration.**
 
@@ -36,7 +36,6 @@ It must say that changes always present, therefore it is hard to stick the plan.
 We meet frequently to cooridinate change of plan and continuing work.
 
 ## Points Summary
-
 - Familiarity with PHP - 13 points
 - Building the Class Activity - 10 points
 - Building the Class Map - 8 points
@@ -45,7 +44,6 @@ We meet frequently to cooridinate change of plan and continuing work.
 - Building wordpress menu - 8 points
 
 Total: 60 points.
-
 
 ## Iteration Conclusion
 - We finished all issues for iteration 1 so far, and everything is on schedule.
@@ -60,18 +58,18 @@ Total: 60 points.
   - The combination between two or more programming languages. We know there is a solution but we have to learn how to do it.
 - The client is satisfied from the product so far.
  
-##[Distribution](http://yerushalmitmovement.com/)
+##[Distribution](http://yerushalmitmovement.com)
 
 ## Closed Issues
-![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_1/close_issues.png)
+![Closed Issues](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_1/close_issues.png)
 
 ## Demonstration:
 
 - Manage Map
-![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_1/ManageMap.png)
+![Manage Map Page](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_1/ManageMap.png)
 
 - Upload Image
-![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_1/UploadImage.png)
+![Upload Image](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_1/UploadImage.png)
 
 
 ## Next Iteration
