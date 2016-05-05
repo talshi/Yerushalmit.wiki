@@ -19,3 +19,4 @@
 - [The Team](https://github.com/talshi/Yerushalmit/wiki/Team)
 
 - [User Manual](https://github.com/talshi/Yerushalmit/wiki/User-Manual)
+- [Developers manual](https://github.com/talshi/Yerushalmit/wiki/Developers-manual)
