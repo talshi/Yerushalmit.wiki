@@ -48,7 +48,18 @@ GoDaddy.
 git/github.
 
 ### Code Rules
-Undetermined.
+- Programming practices and programming style conventions
+  - Comment conventions - comment everything which may be unclear.
+  - Indent style conventions - indentation is mandatory for easily reading the code.
+  - Line length conventions - limit of 80 chars per line.
+  - Naming conventions - use clear and understandable names.
+- Programming principles
+  - Re-use code - don't repeat yourself
+  - KISS - Keep it Short and Simple / Keep it Simple, Silly.
+  - Worse is better - the idea is that quality does not necessarily increase with functionality. There is a point where less functionality ("worse") is a preferable option ("better") in terms of practicality and usability.
+- Programming rules of thumb
+  - If it ain't broke, don't fix it.
+  - You aren't gonna need it - always implement things when you actually need them, never when you just foresee that you need them.
 
 ### System Diagram
-![](https://github.com/talshi/jerorg/blob/master/UML%20-%20use%20case.JPG?raw=true)
+![Use Case](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/UML%20-%20use%20case.JPG)
