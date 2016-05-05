@@ -11,6 +11,11 @@
 ## [Issues](https://github.com/talshi/Yerushalmit/issues)
 
 ## Meeting summaries
+- GoDaddy's server establishment.
+- Building an admin panel for plugin.
+- Planning the template's design and future work on it.
+- Data of the old site has been backed up (as XML), and loaded to the new site.
+
 - [12.4](https://github.com/talshi/Yerushalmit/blob/master/Doc/Meetings/12.4.docx)
 
 ## Iteration Result
@@ -43,10 +48,19 @@ Total: 60 points.
 
 
 ## Iteration Conclusion
-
+- We finished all issues for iteration 1 so far, and everything is on schedule.
+- The product contains the basic elements, which meet the requirements. 
+- There are no tests for the product yet. we made basic and non-formal tests after adding a feature to ensure everything works as fine and everything worked as expected. We should plan and write formal tests and perform them when the product will be stable enough.
+- Our product based on MVC, therefore the team is separated to client and server developers. We are satisfied from the division of labor and each teammate did what he needed to do as expected. There was a clear division of work and every teammate did his issues. We continue to work in this way for now.
+- Daily interaction between teammates is done using Whatsup, Facebook and Gitter. We meet once a week at college.
+- Unfortunately, relevant problems usually was found late and was needed urgent care. We make efforts that problems will be found earlier and at the relevant time.
+- We evaluate all the evaluation points.
+- Relevant risks for now:
+  - There is still risk of unfamiliar technologies, which we are expected to learn on the fly. 
+  - The combination between two or more programming languages. We know there is a solution but we have to learn how to do it.
+- The client is satisfied from the product so far.
+ 
 ##[Distribution](http://yerushalmitmovement.com/)
-- user name: se-class
-- password: se-class
 
 ## closed issues
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_1/close_issues.png)
