@@ -11,6 +11,7 @@
 ## [Issues](https://github.com/talshi/Yerushalmit/issues)
 
 ## Meeting summaries
+- [12.4](https://github.com/talshi/Yerushalmit/blob/master/Doc/Meetings/12.4.docx)
 
 ## Iteration Result
 - We all invested our time to learn and practice PHP, especially in Wordpress environment.
