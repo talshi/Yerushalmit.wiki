@@ -9,7 +9,7 @@
 - Familiarity with Git.
 
 ### License
-This project is open-source. Copyrights © to Yerushalmit movement for part of the project sources.
+This project is open-source. Copyrights to Yerushalmit Movement © for part of the project sources.
 
 ### Using the project
 - To install the project, you need PHP server with MySQL server (like [XAMPP](https://sourceforge.net/projects/xampp/) or similar. XAMPP install all what you need for the environment).
