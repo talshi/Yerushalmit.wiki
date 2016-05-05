@@ -10,7 +10,7 @@
 
 ## [Issues](https://github.com/talshi/Yerushalmit/issues)
 
-## Meeting Summaries
+## Meeting Summary
 - GoDaddy's server establishment.
 - Building an admin panel for plugin.
 - Planning the template's design and future work on it.
