@@ -43,6 +43,10 @@ Total: 60 points.
 
 ## Iteration Conclusion
 
+##[Distribution](http://yerushalmitmovement.com/)
+user name: se-class
+password: se-class
+
 ## closed issues
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_1/close_issues.png)
 
