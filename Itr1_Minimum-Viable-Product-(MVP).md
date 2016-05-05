@@ -6,7 +6,7 @@
 
 ## Roles
 - Scrum Master: talshi
-- Product Owner: Yaara (from organization)
+- Product Owner: Yaara
 
 ## [Issues](https://github.com/talshi/Yerushalmit/issues)
 
