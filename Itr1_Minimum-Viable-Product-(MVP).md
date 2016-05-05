@@ -62,7 +62,7 @@ Total: 60 points.
  
 ##[Distribution](http://yerushalmitmovement.com/)
 
-## closed issues
+## Closed Issues
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_1/close_issues.png)
 
 ## Demonstration:
