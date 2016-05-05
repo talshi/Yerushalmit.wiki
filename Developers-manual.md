@@ -20,7 +20,7 @@ This project is open-source. Copyrights to Yerushalmit Movement © for part of t
          C:\xampp\apps\wordpress\htdocs\wp-content\plugins
 
 ### Bugs and Issues
-All issues are documented at [repository's issues](https://github.com/talshi/Yerushalmit/issues)
+All issues are documented at [repository's issues](https://github.com/talshi/Yerushalmit/issues).
 
 ### Upload a new version
 If you decided to contribute, you may want to upload your version. You should send a pull request in order to merge the changes you have done.
