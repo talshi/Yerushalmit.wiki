@@ -16,7 +16,7 @@
 - Planning the template's design and future work on it.
 - Data of the old site has been backed up (as XML), and loaded to the new site.
 
-- [12.4](https://github.com/talshi/Yerushalmit/blob/master/Doc/Meetings/12.4.docx)
+- [Meeting Summary 12.4.16](https://github.com/talshi/Yerushalmit/blob/master/Doc/Meetings/12.4.docx)
 
 ## Iteration Result
 - We all invested our time to learn and practice PHP, especially in Wordpress environment.
