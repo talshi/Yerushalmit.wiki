@@ -43,6 +43,9 @@ Total: 60 points.
 
 ## Iteration Conclusion
 
+## closed issues
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_1/close_issues.png)
+
 ## Demonstration:
 
 - Manage Map
