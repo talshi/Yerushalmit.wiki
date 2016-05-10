@@ -71,6 +71,9 @@ Total: 60 points.
 - Upload Image
 ![Upload Image](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_1/UploadImage.png)
 
+## Code review
+
+## Testing
 
 ## Next Iteration
 [Iteration 2](https://github.com/talshi/Yerushalmit/wiki/Itr2_Database-and-Mapify-Plugin)
