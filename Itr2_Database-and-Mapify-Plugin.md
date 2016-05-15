@@ -53,6 +53,15 @@ Total: 60 points.
 We finished most of the tasks we wanted. We are going to continue working on part of the tasks which are undone (database, pages) and make some tests in the next iteration.
 
 ## Demonstration:
+- Manage Map page  
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_2/manage-map.png)
+
+- Manage Activity page  
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_2/manage-activity.png)  
+
+- Manage Categories page
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_2/manage-categories.png)
+
 - Establishing database using Wordpress  
 
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_2/DB_Tables.png)
