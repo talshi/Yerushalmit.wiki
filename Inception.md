@@ -1,11 +1,13 @@
 ### Development Method & Technology
 1. [Wordpress](https://wordpress.com)
 
-2. [mean.io](http://mean.io) Web Development.
-   * [mongoDB](https://www.mongodb.org)
-   * [express.js](http://expressjs.com)
+2. ~~[mean.io](http://mean.io) Web Development.~~
+   * ~~[mongoDB](https://www.mongodb.org)~~
+   * ~~[express.js](http://expressjs.com)~~
    * [angular.js](https://angularjs.org)
-   * [node.js](https://nodejs.org)
+   * ~~[node.js](https://nodejs.org)~~
+
+3. PHP 5 using XAMPP (include Apache server and MySQL).
 
 #### Note:
 The development tools may change. It depends on the organization's demands.
