@@ -48,13 +48,14 @@ Someone will care about establishing the data base.
 Total: 60 points.
 
 ## Iteration Conclusion
-
+We finished most of the tasks we wanted. We are going to continue working on part of the tasks which are undone (database, pages) and make some tests in the next iteration.
 
 ## Demonstration:
 
 ## Code review
 
 ## Testing
+
 
 ## Next Iteration
 [Iteration 3](https://github.com/talshi/Yerushalmit/wiki/Itr3_Content,-UI-and-Mapify)
