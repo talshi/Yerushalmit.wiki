@@ -70,10 +70,11 @@ We finished most of the tasks we wanted. We are going to continue working on par
 
 ## Testing
 Local tests only:
-- create database tables on press activiate button.    
-- insert values to the tables.   
-- delete the tables on press deactivate button.   
+- Create database tables on press activate button.    
+- Insert values to the tables.   
+- Delete the tables on press deactivate button.   
 
+All tests passed successfully.
 
 ## Next Iteration
 [Iteration 3](https://github.com/talshi/Yerushalmit/wiki/Itr3_Content,-UI-and-Mapify)
