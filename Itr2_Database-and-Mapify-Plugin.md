@@ -1,10 +1,13 @@
 ## Iteration Goals
-- Establishing database using MongoDB.
-- Building the Classes: DBController, ActivityList,CategoryList ו-Mapify.
+- ~~Establishing database using MongoDB.~~
+- Establishing database using Wordpress.
+- ~~Building the Classes: DBController, ActivityList, CategoryList and Mapify.~~
+- Building database tables (Maps, Activities and Categories) and init tables' columns.
+- Write activate and deactivate functions (for create and drop tables).
 - Building the manage map page.
 - Building the manage activities page.
 - Building the manage category page.
-- Classes tests
+- Classes tests.
 
 ## Roles
 - Scrum Master: stavdv
