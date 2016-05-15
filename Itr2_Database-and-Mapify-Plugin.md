@@ -55,6 +55,7 @@ We finished most of the tasks we wanted. We are going to continue working on par
 ## Code review
 
 ## Testing
+Local tests only.
 
 
 ## Next Iteration
