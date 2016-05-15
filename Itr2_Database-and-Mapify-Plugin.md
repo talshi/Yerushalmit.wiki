@@ -44,5 +44,9 @@ Total: 60 points.
 
 ## Demonstration:
 
+## Code review
+
+## Testing
+
 ## Next Iteration
 [Iteration 3](https://github.com/talshi/Yerushalmit/wiki/Itr3_Content,-UI-and-Mapify)
