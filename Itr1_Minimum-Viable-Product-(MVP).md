@@ -74,9 +74,9 @@ Total: 60 points.
 ## Code review
 
 ## Testing
-Local tests only.
-Unit tests was not written yet.
-In the end of iteration 2 and from iteration 3 we will do more formal tests.
+Local tests only.  
+Unit tests was not written yet.  
+In the end of iteration 2 and from iteration 3 we will do more formal tests.  
 
 ## Next Iteration
 [Iteration 2](https://github.com/talshi/Yerushalmit/wiki/Itr2_Database-and-Mapify-Plugin)
