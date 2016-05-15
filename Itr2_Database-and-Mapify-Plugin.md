@@ -55,7 +55,10 @@ We finished most of the tasks we wanted. We are going to continue working on par
 ## Code review
 
 ## Testing
-Local tests only.
+Local tests only:
+- create database tables on press activiate button.    
+- insert values to the tables.   
+- delete the tables on press deactivate button.   
 
 
 ## Next Iteration
