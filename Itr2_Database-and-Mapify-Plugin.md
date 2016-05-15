@@ -17,6 +17,8 @@
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_2/issues_image_1.png)
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_2/issues_image_2.png)
 
+- Closed issues
+
 ## Iteration Result
 Not done yet.
 
