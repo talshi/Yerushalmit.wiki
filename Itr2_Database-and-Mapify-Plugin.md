@@ -31,6 +31,15 @@ On implement.
 
 ## Points Summary
 
+Building database tables (Maps, Activities and Categories) and init tables' columns - 10 points
+Write activate and deactivate functions (for create and drop tables) - 10 points
+Building the manage map page - 10 points 
+Building the manage activities page - 13 points
+Building the manage category page - 8 points
+Classes tests - 9 points
+
+Total: 60 points.
+
 ## Iteration Conclusion
 
 ## Demonstration:
