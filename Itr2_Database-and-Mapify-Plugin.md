@@ -27,7 +27,14 @@ Those who built the UI will continue to build the rest pages.
 Someone will care about establishing the data base.
 
 ## Tasks Status
-On implement.
+- We established the plugin database, including 3 tables - map, activities and categories.  
+- We built the UI screens:  
+  - Manage map page was finished.  
+  - We started to build the manage activities page. Most of the work has done.  
+  - We started to build the manage categories page.  
+  - We still need to connect the database to the UI, meaning that each add/remove activities/categories is occured in the database.  
+- We have done some simple tests on the database to ensure that the tables are created by activate function automatic call, and also are dropped by deactivate function automatic call.  
+- The significant tests will be done in the next iteration.    
 
 ## Points Summary
 
@@ -41,6 +48,7 @@ On implement.
 Total: 60 points.
 
 ## Iteration Conclusion
+
 
 ## Demonstration:
 
