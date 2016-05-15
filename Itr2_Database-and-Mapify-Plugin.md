@@ -51,6 +51,9 @@ Total: 60 points.
 We finished most of the tasks we wanted. We are going to continue working on part of the tasks which are undone (database, pages) and make some tests in the next iteration.
 
 ## Demonstration:
+- Establishing database using Wordpress  
+
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_2/DB_Tables.png)
 
 ## Code review
 
