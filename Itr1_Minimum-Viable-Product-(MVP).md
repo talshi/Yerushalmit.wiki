@@ -72,6 +72,14 @@ Total: 60 points.
 ![Upload Image](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_1/UploadImage.png)
 
 ## Code review
+Code review will be done according to the team separation, e.g client side and server side developers.  
+The client side developers will review the server side developers and and conversely.
+
+From the point of view of client side developers, the server side developers worked well.  
+The client side developers noticed using non significant names for function once in a while but not usually.
+Most of the fixes were delivered on the fly and immediately.
+
+From the point of view of the server side developers, fixes and changes that connected to the server side functionality and significant for the work were delivered immediately. 
 
 ## Testing
 Local tests only.  
