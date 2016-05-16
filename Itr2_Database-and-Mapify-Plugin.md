@@ -23,7 +23,11 @@
 
 
 ## Iteration Result
-Not done yet.
+We have done quite much. Unfortunately, we did not finished the database part because of problems that appeared during work.  
+In the next iteration, we plan to find solutions for the new problems in database section.
+All other tasks have done successfully and we move on with the new tasks.
+Briefly, the plan for the next iteration is to concentrate in the site (until now we concentrated in the site's admin section).
+We plan to design the Wordpress template and inject the plugin to one of the page.
 
 ## Team Cooperation
 As usual, we will seperate to pairs and teams for efficient work.
