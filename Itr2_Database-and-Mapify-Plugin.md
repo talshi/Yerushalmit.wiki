@@ -69,10 +69,13 @@ We finished most of the tasks we wanted. We are going to continue working on par
 
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_2/DB_Tables.png)
 
-## Code review
+## Code Review
+Notes that were up during the work:
+- Make efforts two build OOP way, i.e use classes and access identifiers (public, private) instead of scripting-like and on the fly programming.
+- Consider code design before coding. Don't code on the fly, because it causes bugs in the future.
 
 ## Testing
-Local tests only:
+Local tests only (no unit tests):
 - Create database tables on press activate button.    
 - Insert values to the tables.   
 - Delete the tables on press deactivate button.   
