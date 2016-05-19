@@ -8,6 +8,8 @@
 - Scrum Master: 
 - Product Owner: Yaara
 
+## Issues
+
 ## Iteration Result
 Not done yet.
 
