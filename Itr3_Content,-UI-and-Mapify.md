@@ -5,7 +5,7 @@
 - Fix bugs and problems.
 
 ## Roles
-- Scrum Master: 
+- Scrum Master: gabrielaes
 - Product Owner: Yaara
 
 ## Issues
@@ -14,15 +14,19 @@
 Not done yet.
 
 ## Team Cooperation
+We continue to work as separated teams - server's side and client's side.   
 
 ## Tasks Status
 On implement.
 
 ## Points Summary
+On implement.
 
 ## Iteration Conclusion
+Not done yet.
 
-## Demonstration:
+## Demonstration
+Not done yet.
 
 ## Code Review
 
