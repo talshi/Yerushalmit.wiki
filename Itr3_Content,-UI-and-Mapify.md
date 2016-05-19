@@ -20,7 +20,14 @@ We continue to work as separated teams - server's side and client's side.
 On implement.
 
 ## Points Summary
-On implement.
+Upload image 10 points
+System tests 8 points
+UI design fixes 10 points
+Build DB functions 10 points
+Site construction and design 13 points
+Building the manage category page 10 points
+
+Total:61 points
 
 ## Iteration Conclusion
 Not done yet.
