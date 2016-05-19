@@ -31,6 +31,8 @@ Not done yet.
 ## Code Review
 
 ## Testing
+- Database tests.
+- UI functionality tests.
 
 ## Next Iteration
 [Iteration 4](https://github.com/talshi/Yerushalmit/wiki/Itr4_Wordpress-template,-Plugin-installation-and-tests) 
