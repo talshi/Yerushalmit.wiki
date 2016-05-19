@@ -5,8 +5,8 @@
 - Fix bugs and problems.
 
 ## Roles
-Scrum Master: 
-Product Owner: Yaara
+- Scrum Master: 
+- Product Owner: Yaara
 
 ## Iteration Result
 Not done yet.
