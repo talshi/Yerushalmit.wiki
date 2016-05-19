@@ -1,11 +1,12 @@
-## Scrum Master
-talshi
-
 ## Iteration Goals
 - Entering content.
 - Main UI characterization and style.
 - Complete unfinished goals from the previous iteration.
 - Fix bugs and problems.
+
+## Roles
+Scrum Master: 
+Product Owner: Yaara
 
 ## Iteration Result
 Not done yet.
