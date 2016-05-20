@@ -1,3 +1,4 @@
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/User%20Manual/wordpress.jpg)
 # User Manual
 
 This manual will help you to use the Yerusalmit system. The system is mainly based on wordpress, including Mapify plugin.
