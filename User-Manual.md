@@ -49,9 +49,9 @@ You can set up one under the other menu page.
 ### Mapify plugin
 * Install Mapify
 
-Press: plugins->install plugin->add new
+Press: plugins->install plugin->add new  
 
--image
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/User%20Manual/7.png)
 
 add new->upload plugin
 
