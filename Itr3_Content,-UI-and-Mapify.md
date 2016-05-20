@@ -9,6 +9,7 @@
 - Product Owner: Yaara
 
 ## Issues
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_3/open_issues.png)
 
 ## Iteration Result
 Not done yet.
