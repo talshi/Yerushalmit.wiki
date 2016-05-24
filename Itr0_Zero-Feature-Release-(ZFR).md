@@ -9,9 +9,7 @@ ZFR organize the management and infrastructure aspects.
 * Iteration 3 - Content, UI and Mapify
 * Iteration 4 - Wordpress template, Plugin installation and tests
 
-## [Issues](https://github.com/talshi/Yerushalmit/issues)
-
-## [Product Backlog](https://github.com/talshi/Yerushalmit/labels/0%20-%20Backlog)
+## [Product Backlog](https://github.com/talshi/Yerushalmit/issues)
 
 ## [Itearation 1](https://github.com/talshi/Yerushalmit/wiki/Minimum-Viable-Product-(MVP))
 
