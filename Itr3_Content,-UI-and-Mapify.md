@@ -35,14 +35,26 @@ Total:61 points
 Not done yet.
 
 ## Demonstration
-Not done yet.
+In Construction.
 
 ## Code Review
 Not done yet.
 
 ## Testing
+Testing was **NOT** made by TDD method.  
+We decided it is too late to use TDD in this stage, because the plugin almost finished.  
+(note: we checked for unit test library for PHP called PHPUnit. This is HUGE library that we have no time to learn in our schedule, and as mention, we need to write the tests before things get done - so it is not relevant).  
+
+However, we did some other tests as following.
 - Database tests.
+  - Insert/Update/Delete test for map table.
+  - Insert/Update/Delete test for activities table.
+  - Insert/Update/Delete test for categories table.
+  - Add/Delete buttons test.
 - UI functionality tests.
+  - Create mock object for demonstrate add or remove map, activity or category from table (table will be shown in site).
+  - UI visual test (there is no way to test the design, only simple tests for the general functionallity)
+  - Responsive UI - we checked that the plugin supports Chrome, Firefox, Opera, IE, and also that it is responsive (mobile support).
 
 ## Next Iteration
 [Iteration 4](https://github.com/talshi/Yerushalmit/wiki/Itr4_Wordpress-template,-Plugin-installation-and-tests) 
