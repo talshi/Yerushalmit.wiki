@@ -4,7 +4,7 @@
 
 - [GitHub Repository](https://github.com/talshi/Yerushalmit)
 - [Wiki](https://github.com/talshi/Yerushalmit/wiki)
-- Familiarity with HTML, CSS, Javascript, jQuery, PHP, mongoDB, AngularJS and Wordpress.
+- Familiarity with HTML, CSS, Javascript, jQuery, PHP, AngularJS and Wordpress.
 - Familiarity with MVC platform.
 - Familiarity with Git.
 
