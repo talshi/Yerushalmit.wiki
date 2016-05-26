@@ -35,7 +35,9 @@ We continue to work as separated teams - server's side and client's side.
 Total:61 points
 
 ## Iteration Conclusion
-In Construction.
+We did all what we expected as mention in tasks status.  
+In the next iteration, we will concentrate in the visual site (not the site admin interface).
+We will inject the plugin to site and check everything is working as fine.
 
 ## Demonstration
 In Construction.
