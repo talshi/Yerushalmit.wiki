@@ -13,7 +13,7 @@
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_3/open_isuues2.png)
 
 ## Iteration Result
-Not done yet.
+See [Tasks Status](https://github.com/talshi/Yerushalmit/wiki/Itr3_Content%2C-UI-and-Mapify/_edit#tasks-status).
 
 ## Team Cooperation
 We continue to work as separated teams - server's side and client's side.   
