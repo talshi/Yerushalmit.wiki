@@ -19,7 +19,10 @@ Not done yet.
 We continue to work as separated teams - server's side and client's side.   
 
 ## Tasks Status
-On implement.
+- We installed the template ahead of schedule and we started to insert some content.
+- We finished the plugin's core (the minimum features to have according to requirements).
+- We made tests especially on DB, but also on UI, as detailed as follows.
+- We finished undone tasks from previous iteration.
 
 ## Points Summary
 - Upload image 10 points  
@@ -32,7 +35,7 @@ On implement.
 Total:61 points
 
 ## Iteration Conclusion
-Not done yet.
+In Construction.
 
 ## Demonstration
 In Construction.
