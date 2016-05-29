@@ -9,8 +9,12 @@
 - Product Owner: Yaara
 
 ## Issues
+
+- At the beginning 
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_3/open_issues.png)
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_3/open_isuues2.png)
+
+-Closed issues
 
 ## Iteration Result
 See [Tasks Status](https://github.com/talshi/Yerushalmit/wiki/Itr3_Content%2C-UI-and-Mapify/_edit#tasks-status).
