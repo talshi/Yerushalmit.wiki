@@ -43,7 +43,11 @@ We will inject the plugin to site and check everything is working as fine.
 In Construction.
 
 ## Code Review
-Not done yet.
+
+- [server side](https://github.com/talshi/Yerushalmit/issues/66)
+
+- [client side](https://)
+
 
 ## Testing
 Testing was **NOT** made by TDD method.  
