@@ -48,9 +48,9 @@ In Construction.
 
 ## Code Review
 
-- [server side- to the client side](https://github.com/talshi/Yerushalmit/issues/66)
+- [Server Side to Client Side](https://github.com/talshi/Yerushalmit/issues/66) - Matching table values of admin side activities and DB activities table.
 
-- [client side- to the Server side](https://github.com/talshi/Yerushalmit/issues/67)
+- [Client Side to Server Side](https://github.com/talshi/Yerushalmit/issues/67) - Pay attention when you deactivate the plugin and the table does not exist (edge case).
 
 
 ## Testing
