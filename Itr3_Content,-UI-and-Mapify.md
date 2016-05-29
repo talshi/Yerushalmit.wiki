@@ -44,9 +44,9 @@ In Construction.
 
 ## Code Review
 
-- [server side](https://github.com/talshi/Yerushalmit/issues/66)
+- [server side- to the client side](https://github.com/talshi/Yerushalmit/issues/66)
 
-- [client side](https://)
+- [client side- to the Server side](https://github.com/talshi/Yerushalmit/issues/67)
 
 
 ## Testing
