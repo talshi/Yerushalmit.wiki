@@ -1,7 +1,9 @@
 ## Iteration Goals
 - Building the whole wordpress website (i.e the rest of the content, other plugins the organization team require etc...)
 - Wordpress template Installation.
+- Building update DB functions.
 - Plugin final Installation.
+- Refactoring code.
 - Final Tests.
 
 ## Roles
