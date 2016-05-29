@@ -17,7 +17,7 @@
 - Closed issues
 
 ## Iteration Result
-See [Tasks Status](https://github.com/talshi/Yerushalmit/wiki/Itr3_Content%2C-UI-and-Mapify/_edit#tasks-status).
+See [Tasks Status](https://github.com/talshi/Yerushalmit/wiki/Itr3_Content,-UI-and-Mapify#tasks-status).
 
 ## Team Cooperation
 We continue to work as separated teams - server's side and client's side.   
