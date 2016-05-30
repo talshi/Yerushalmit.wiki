@@ -15,6 +15,9 @@
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_3/open_isuues2.png)
 
 - Closed issues
+![](https://github.com/talshi/Yerushalmit/raw/master/Doc/Iteration_3/close_issues.png)
+![](https://github.com/talshi/Yerushalmit/raw/master/Doc/Iteration_3/closed%20issues%201.png)
+![](https://github.com/talshi/Yerushalmit/raw/master/Doc/Iteration_3/closed%20issues%202.png)
 
 ## Iteration Result
 See [Tasks Status](https://github.com/talshi/Yerushalmit/wiki/Itr3_Content,-UI-and-Mapify#tasks-status).
