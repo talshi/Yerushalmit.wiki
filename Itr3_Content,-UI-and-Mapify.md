@@ -47,7 +47,10 @@ In the next iteration, we will concentrate in the visual site (not the site admi
 We will inject the plugin to site and check everything is working as fine.
 
 ## Demonstration
-In Construction.
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_3/describe%20activity%201.png)
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_3/describe%20activity%202.png)
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_3/describe%20category.png)
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_3/show%20activity%20describe.png)
 
 ## Code Review
 
