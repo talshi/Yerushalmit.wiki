@@ -44,8 +44,10 @@ Total:61 points
 
 ## Iteration Conclusion
 We did all what we expected as mention in tasks status.  
-We learn how to work with WordPress DB.
-We learn how to make significant validations for forms (client and server validations).
+We learn how to work with WordPress DB.  
+We learn how to make significant validations for forms (client and server validations).  
+In this iteration we used AngularJS in client's side, git branches for organized work, git tags.
+We are also going to do code refactoring in the next iteration (all was learned in the lectures).  
 
 ## Demonstration
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_3/describe%20activity%201.png)
@@ -54,7 +56,6 @@ We learn how to make significant validations for forms (client and server valida
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_3/show%20activity%20describe.png)
 
 ## Code Review
-
 - [Server Side to Client Side](https://github.com/talshi/Yerushalmit/issues/66) - Matching table values of admin side activities and DB activities table.
 
 - [Client Side to Server Side](https://github.com/talshi/Yerushalmit/issues/67) - Pay attention when you deactivate the plugin and the table does not exist (edge case).
