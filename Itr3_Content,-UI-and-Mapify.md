@@ -20,7 +20,11 @@
 ![](https://github.com/talshi/Yerushalmit/raw/master/Doc/Iteration_3/closed%20issues%202.png)
 
 ## Iteration Result
-See [Tasks Status](https://github.com/talshi/Yerushalmit/wiki/Itr3_Content,-UI-and-Mapify#tasks-status).
+The plugin is almost finished.  
+There is DB ready to use and the UI is finished (except for some not significant fixes we may do).  
+We are working now and in the next iteration on the website and how to inject the plugin in it.  
+This is the 'simple' task that is left.  
+More information about specific details are explained as follows.
 
 ## Team Cooperation
 We continue to work as separated teams - server's side and client's side. 
