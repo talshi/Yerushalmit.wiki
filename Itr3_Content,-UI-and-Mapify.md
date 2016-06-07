@@ -44,8 +44,8 @@ Total:61 points
 
 ## Iteration Conclusion
 We did all what we expected as mention in tasks status.  
-In the next iteration, we will concentrate in the visual site (not the site admin interface).  
-We will inject the plugin to site and check everything is working as fine.
+We learn how to work with WordPress DB.
+We learn how to make significant validations for forms (client and server validations).
 
 ## Demonstration
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_3/describe%20activity%201.png)
@@ -76,4 +76,6 @@ However, we did some other tests as following.
   - Responsive UI - we checked that the plugin supports Chrome, Firefox, Opera, IE, and also that it is responsive (mobile support).
 
 ## Next Iteration
+In the next iteration, we will concentrate in the visual site (not the site admin interface). 
+We will inject the plugin to site and check everything is working as fine.   
 [Iteration 4](https://github.com/talshi/Yerushalmit/wiki/Itr4_Wordpress-template,-Plugin-installation-and-tests) 
