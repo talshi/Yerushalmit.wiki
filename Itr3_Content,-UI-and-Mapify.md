@@ -23,7 +23,8 @@
 See [Tasks Status](https://github.com/talshi/Yerushalmit/wiki/Itr3_Content,-UI-and-Mapify#tasks-status).
 
 ## Team Cooperation
-We continue to work as separated teams - server's side and client's side.   
+We continue to work as separated teams - server's side and client's side. 
+We also work using git branches, each of us worked on his branch.  
 
 ## Tasks Status
 - We installed the template ahead of schedule and we started to insert some content.
@@ -57,7 +58,6 @@ We will inject the plugin to site and check everything is working as fine.
 - [Server Side to Client Side](https://github.com/talshi/Yerushalmit/issues/66) - Matching table values of admin side activities and DB activities table.
 
 - [Client Side to Server Side](https://github.com/talshi/Yerushalmit/issues/67) - Pay attention when you deactivate the plugin and the table does not exist (edge case).
-
 
 ## Testing
 Testing was **NOT** made by TDD method.  
