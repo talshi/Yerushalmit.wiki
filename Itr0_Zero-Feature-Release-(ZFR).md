@@ -53,4 +53,4 @@ In this iteration we hope the main functionality of the plugin will be done, mea
 
 ## Prototype
 The files of the plugin exists in [code page](https://github.com/talshi/Yerushalmit).  
-The whole prototype of the project is in [HERE](https://github.com/talshi/Yerushalmit/raw/master/Doc/Prototype.pdf).
+The whole mockups of the project is in [HERE](https://github.com/talshi/Yerushalmit/raw/master/Doc/Prototype.pdf).
