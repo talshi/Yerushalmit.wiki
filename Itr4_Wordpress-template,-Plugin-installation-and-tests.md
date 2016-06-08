@@ -33,13 +33,13 @@ We made the integration of all the components in the system (i.e. we connected t
 - We did final tests. It will be discussed in detail in [Testing](https://github.com/talshi/Yerushalmit/wiki/Itr4_Wordpress-template%2C-Plugin-installation-and-tests/_edit#testing) .
 
 ## Points Summary
-- Wordpress template Installation
-- Building update DB functions 10 points
-- Plugin final Installation
-- Refactoring code
-- Final Tests 
+- Wordpress template Installation - 8 points
+- Building update DB functions -  10 points
+- Plugin final Installation - 8 points
+- Refactoring code - 13 points 
+- Final Tests - 10 points
 
-Total: 
+Total: 49
 
 ## Iteration Conclusion
 The most important this we learned in this iteration is how to work together as a whole team.  
