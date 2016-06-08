@@ -67,3 +67,11 @@ open or drag the plugin file .zip format, and press install now button
 
 
 * Using Mapify
+After installing the plug-in will be Mapify in our menu
+
+- Manage Map
+- Manage Activities
+- Upload Images to Neighborhood
+- Manage Categories
+- Preview
+- Publish Your Map
