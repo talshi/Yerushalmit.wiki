@@ -57,6 +57,8 @@ Press add new
 
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/User%20Manual/8.png)
 
+Press upload plugin 
+
 open or drag the plugin file .zip format, and press install now button
 
 -image  
