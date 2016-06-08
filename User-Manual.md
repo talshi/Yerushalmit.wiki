@@ -55,7 +55,7 @@ Press: plugins->install plugin->add new
 
 add new->upload plugin
 
--image
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/User%20Manual/8.png)
 
 open or drag the plugin file .zip format, and press install now button
 
