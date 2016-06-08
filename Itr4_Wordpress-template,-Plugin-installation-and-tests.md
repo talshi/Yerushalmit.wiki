@@ -36,10 +36,10 @@ We made the integration of all the components in the system (i.e. we connected t
 - Wordpress template Installation - 8 points
 - Building update DB functions -  10 points
 - Plugin final Installation - 8 points
-- Refactoring code - 13 points 
+- Refactoring code - 10 points 
 - Final Tests - 10 points
 
-Total: 49
+Total: 46
 
 ## Iteration Conclusion
 The most important this we learned in this iteration is how to work together as a whole team.  
