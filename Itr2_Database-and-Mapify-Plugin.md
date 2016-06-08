@@ -75,7 +75,7 @@ We finished most of the tasks we wanted. We are going to continue working on par
 
 ## Code Review
 Notes that were up during the work:
-- Make efforts two build OOP way, i.e use classes and access identifiers (public, private) instead of scripting-like and on the fly programming.
+- Make efforts to build OOP way, i.e use classes and access identifiers (public, private) instead of scripting-like and on the fly programming.
 - Consider code design before coding. Don't code on the fly, because it causes bugs in the future.
 
 ## Testing
