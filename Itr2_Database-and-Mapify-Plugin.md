@@ -32,7 +32,7 @@ We plan to design the Wordpress template and inject the plugin to one of the pag
 ## Team Cooperation
 As usual, we will seperate to pairs and teams for efficient work.
 Those who built the classes will continue with classes test.
-Those who built the UI will continue to build the rest pages.
+Those who built the UI will continue to build the rest of the pages.
 Someone will care about establishing the data base.
 
 ## Tasks Status
