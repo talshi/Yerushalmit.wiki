@@ -33,6 +33,11 @@ We made the integration of all the components in the system (i.e. we connected t
 ## Points Summary
 
 ## Iteration Conclusion
+The most important this we learned in this iteration is how to work together as a whole team.  
+Until now, we divided to small teams (or sometimes alone). This week, we had to do the integration of everything, therefore we had to sit together.  
+The work was professional, everyone knew their job and if there were problems during the integration, we fixed it very fast.  
+In conclusion, the decisions we made during the iterations were considered enough, with thinking about each part of the process.  
+For improvement we will mention that sometimes we over-estimated our time and sometimes tasks were not finished on time. Therefore, this caused unnecessary pressure.
 
 ## Demonstration
 
