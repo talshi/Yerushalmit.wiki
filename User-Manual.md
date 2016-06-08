@@ -65,10 +65,9 @@ open or drag the plugin file .zip format, and press install now button
 
 -image  
 
+* Using Mapify 
 
-* Using Mapify
 After installing the plug-in will be Mapify in our menu
-
 - Manage Map
 - Manage Activities
 - Upload Images to Neighborhood
