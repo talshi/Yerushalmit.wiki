@@ -16,7 +16,9 @@
 - Closed issues
 
 ## Iteration Result
-Not done yet.
+We made code refactoring and now the code is organized and easy to edit.
+All the tests were passed.
+The plugin was installed on the server. 
 
 ## Team Cooperation
 In this iteration, we worked together as much as we could (2-4 people at the time, at least one from the server's side and at least one from the client's side).  
@@ -24,7 +26,7 @@ We made the integration of all the components in the system (i.e. we connected t
 
 ## Tasks Status
 - The content will be entered by the organization. We just added some random content for visual impression.  
-- We finished to install adn configure the template (continued from iteration 3).  
+- We finished to install and configure the template (continued from iteration 3).  
 - DB is finished. We connected all the components (buttons, tables, etc) with DB. We can save, update or remove data as we wish.  
 - We installed the last version of the plugin in the server.  
 - The most significant task we chose to do is code refactoring. Actually, in this iteration we optimized all what we can. We removed unnecessary code and notes, and we divided all files (CSS, JS, HTML, PHP) to seperated files for modularity.  
