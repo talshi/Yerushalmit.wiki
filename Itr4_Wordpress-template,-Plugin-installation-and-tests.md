@@ -39,3 +39,6 @@ We made the integration of all the components in the system (i.e. we connected t
 ## Code Review
 
 ## Testing
+Most of the tests was done on the UI.  
+We make sure that all buttons (for add, update or remove) worked as well.  
+We also made validation tests in all the forms, to make sure the user will not enter invalid information.  
