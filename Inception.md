@@ -4,7 +4,7 @@
 2. ~~[mean.io](http://mean.io) Web Development.~~
    * ~~[mongoDB](https://www.mongodb.org)~~
    * ~~[express.js](http://expressjs.com)~~
-   * [angular.js](https://angularjs.org)
+   * [AngularJS](https://angularjs.org)
    * ~~[node.js](https://nodejs.org)~~
 
 3. PHP 5 using XAMPP (include Apache server and MySQL).
