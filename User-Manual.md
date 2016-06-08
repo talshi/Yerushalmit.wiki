@@ -59,6 +59,8 @@ Press add new
 
 Press upload plugin 
 
+-image 
+
 open or drag the plugin file .zip format, and press install now button
 
 -image  
