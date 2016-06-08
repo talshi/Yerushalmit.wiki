@@ -53,7 +53,7 @@ Press: plugins->install plugin->add new
 
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/User%20Manual/7.png)
 
-add new->upload plugin
+Press add new 
 
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/User%20Manual/8.png)
 
