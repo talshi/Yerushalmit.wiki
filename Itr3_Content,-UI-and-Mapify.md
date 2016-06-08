@@ -23,7 +23,7 @@
 The plugin is almost finished.  
 There is DB ready to use and the UI is finished (except for some not significant fixes we may do).  
 We are working now and in the next iteration on the website and how to inject the plugin in it.  
-This is the 'simple' task that is left.  
+That's the 'simple' task which left.  
 More information about specific details are explained as follows.
 
 ## Team Cooperation
