@@ -81,4 +81,5 @@ Database tests:
 
 Client side - admin
 - Validiation - We pressed on save image and upload image buttons with no values.  
-- Test the DB working with client - admin
+- Check the connection between the DB and the client - admin.
+- Check the sort by category name in manage category page.
