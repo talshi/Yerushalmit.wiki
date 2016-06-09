@@ -11,7 +11,9 @@
 - Product Owner: Yaara
 
 ## Issues
-- Open issues
+- Open issues  
+
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_4/open_issues.png)
 
 - Closed issues
 
