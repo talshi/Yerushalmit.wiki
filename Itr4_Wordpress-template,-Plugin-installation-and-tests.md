@@ -68,4 +68,4 @@ Database tests:
 - Insert/Update/Delete test for activities_image table with real values from the client side.  
 - Insert unvalid values in the text filed to the dataBase in the admin side.  
 - Press on the "save" button with an empty values- requeird tests.
-- Drop unexist table.    
+- validation - try to drop unexist table.    
