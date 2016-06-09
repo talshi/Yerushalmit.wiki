@@ -52,7 +52,9 @@ For improvement we will mention that sometimes we over-estimated our time and so
 
 ## Code Review
 
-[Server Side to Client Side](https://github.com/talshi/Yerushalmit/issues/103)
+[Server Side to Client Side - public](https://github.com/talshi/Yerushalmit/issues/103)  
+[Server side to Client side - admin](http://)  
+[Client side to server side](http://)  
 
 ## Testing
 Most of the tests was done on the UI.  
