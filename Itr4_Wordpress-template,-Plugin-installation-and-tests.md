@@ -76,8 +76,9 @@ Database tests:
 - Insert/Update/Delete test for categories table with real values from the client side.  
 - Insert/Update/Delete test for activities_image table with real values from the client side.  
 - Insert unvalid values in the text filed to the dataBase in the admin side.  
-- Press on the "save" button with an empty values- requeird tests.
-- validation - try to drop unexist table.   
+- Press on the "save" button when fields are empty- requeird tests.
+- validation - try dropping unexist table.   
 
 Client side - admin
 - Validiation - We pressed on save image and upload image buttons with no values.  
+- Test the DB working with client - admin
