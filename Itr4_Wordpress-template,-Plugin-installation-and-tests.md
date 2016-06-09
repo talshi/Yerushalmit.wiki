@@ -59,4 +59,12 @@ For improvement we will mention that sometimes we over-estimated our time and so
 ## Testing
 Most of the tests was done on the UI.  
 We make sure that all buttons (for add, update or remove) worked as well.  
-We also made validation tests in all the forms, to make sure the user will not enter invalid information.  
+We also made validation tests in all the forms, to make sure the user will not enter invalid information.    
+
+Database tests:
+- Insert/Update/Delete test for map table with real values from the client side.  
+- Insert/Update/Delete test for activities table with real values from the client side.  
+- Insert/Update/Delete test for categories table with real values from the client side.  
+- Insert/Update/Delete test for activities_image table with real values from the client side.  
+- Insert unvalid values in the text filed to the dataBase in the admin side.  
+- Press on the "save" button with an empty values- requeird tests.    
