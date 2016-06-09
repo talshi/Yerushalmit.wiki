@@ -53,7 +53,7 @@ For improvement we will mention that sometimes we over-estimated our time and so
 ## Code Review
 
 [Server Side to Client Side (public)](https://github.com/talshi/Yerushalmit/issues/103) -When pointing the cursor on the map a logo should be shown.      
-[Server side to Client side - admin](http://)  
+[Server side to Client side - admin](https://github.com/talshi/Yerushalmit/issues/104) -In Manage-Activity page change the text field type from text to date.   
 [Client side to server side](http://)  
 
 ## Testing
