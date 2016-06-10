@@ -24,7 +24,12 @@
 ## Iteration Result
 We made code refactoring and now the code is organized and easy to edit.
 All the tests were passed.
-The plugin was installed on the server. 
+The plugin was installed on the server.  
+We optimized and improved almost every page in the plugin.  
+We added some DB functions for buttons we added in UI (remove selected and remove all).  
+We also added page for managing activities images.  
+The plugin is quite responsive (but not perfect). But it's not a problem because the plugin was not designed for easy mobile use (it is possible but not comfortable). We assume that the client will prefer to use the plugin with PC.
+If there was a significant need for mobile use, we were planning the system UI differently.
 
 ## Team Cooperation
 In this iteration, we worked together as much as we could (2-4 people at the time, at least one from the server's side and at least one from the client's side).  
