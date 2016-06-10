@@ -40,7 +40,7 @@ After writing the SRS file, we will know better and be sure about the tools we w
 
 ### Development Environment
 * [Git](https://git-scm.com) for version controlling.
-* [Brackets](http://brackets.io) for editing code.
+* [Brackets](http://brackets.io) or [WebMatrix](https://www.microsoft.com/web/webmatrix) or [Eclipse PHP](https://eclipse.org/pdt) for editing code. 
 * [Azure](https://azure.microsoft.com) for distribution of the web app.
 
 ### Distribution
