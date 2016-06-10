@@ -8,7 +8,6 @@
 
 ## Roles
 - Scrum Master: guybi
-- Product Owner: Yaara
 
 ## Issues
 - Open issues  
