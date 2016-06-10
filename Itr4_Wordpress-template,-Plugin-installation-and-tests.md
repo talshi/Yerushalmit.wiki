@@ -70,20 +70,23 @@ For improvement we will mention that sometimes we over-estimated our time and so
 [Client side to server side](https://github.com/talshi/Yerushalmit/issues/105)-when you change the main image you should clean the activity table in order to determine a new marker.    
 
 ## Testing
-Most of the tests was done on the UI.  
+Most of the tests were done on the UI.  
 We make sure that all buttons (for add, update or remove) worked as well.  
 We also made validation tests in all the forms, to make sure the user will not enter invalid information.    
 
-Database tests:
-- Insert/Update/Delete test for map table with real values from the client side.  
-- Insert/Update/Delete test for activities table with real values from the client side.  
-- Insert/Update/Delete test for categories table with real values from the client side.  
-- Insert/Update/Delete test for activities_image table with real values from the client side.  
-- Insert unvalid values in the text filed to the dataBase in the admin side.  
-- Press on the "save" button when fields are empty- requeird tests.
-- validation - try dropping unexist table.   
+- Database tests:
+  - Insert/Update/Delete test for map table with real values from the client side.  
+  - Insert/Update/Delete test for activities table with real values from the client side.  
+  - Insert/Update/Delete test for categories table with real values from the client side.  
+  - Insert/Update/Delete test for activities_image table with real values from the client side.  
+  - Insert unvalid values in the text filed to the dataBase in the admin side.  
+  - Press on the "save" button when fields are empty - required tests.
+  - validation - try dropping unexist table.   
 
-Client side - admin
-- Validiation - We pressed on save image and upload image buttons with no values.  
-- Check the connection between the DB and the client - admin.
-- Check the sort by category name in manage category page.
+- Client side - admin
+  - Validiation - we pressed on save image and upload image buttons with no values.  
+  - Check the connection between the DB and the client - admin.
+  - Check the sort by category name in manage category page.
+
+- Responsive tests:
+  Test the plugin in mobile - the test did not pass. There are issues we did not have time to solve. Read [Iteration Result](https://github.com/talshi/Yerushalmit/wiki/Itr4_Wordpress-template%2C-Plugin-installation-and-tests/_edit#iteration-result) for more details.
