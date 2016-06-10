@@ -6,7 +6,6 @@
 
 ## Roles
 - Scrum Master: gabrielaes
-- Product Owner: Yaara
 
 ## Issues
 
