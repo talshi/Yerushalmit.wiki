@@ -108,7 +108,14 @@ The develop progress was divided into 5 iterations:
 - Iteration 3 - Content, UI and Mapify.
 - Iteration 4 - Wordpress template, Plugin installation and tests.  
 
-summery for all iteration  
-- Iteration duration - each iteration took two weeks, it was enough time to finish all iteration tasks.   
+summery for all iteration:
+  
+- Iteration duration - each iteration took two weeks, it was enough time to finish all iteration tasks.
+- Number of iteration - the number of the iteration was enough, it enabled us to divide the main tasks into sub-tasks. Every iteration had a context, an unique milestone, that expresses a  main idea in the project.     
+- Summery-points - We set the points to a scala from 8 to 13:  8- for easy task, 10- for medium task 13- for hard task. In that way we can manage our tasks by the time we have to spend for them, and the complexity of the tasks - if there are things we should learn before comitting the changes.
+- Itreation conclusion -helped us plan our next iteration better, and learn what we've done wrong in previous iterations.      
 
 #### Project Reflexion
+
+- For DB mangement, we wanted to use mongoDB, and to established databse. But while re-thinking we learned that we can use wordpress's database. And eventually we started using mySQL.
+- We had a problem that we didn't understand the connection between php and javascript and how it works together. It took us a long time to learn how these two languages communicate. Eventually, after a lot of effort and time we solved the problem using, among the rest , ajax.
