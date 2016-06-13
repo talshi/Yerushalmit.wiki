@@ -99,7 +99,7 @@ We also made validation tests in all the forms, to make sure the user will not e
 - [Developer Manual](https://github.com/talshi/Yerushalmit/wiki/Developers-manual)
 
 #### Team's Spirit
-At the beginning ,we have used the [Code of Conduct](https://github.com/talshi/Yerushalmit/wiki/The Team#Code of Conduct) for the project being at progress.  
+At the beginning ,we have used the [Code of Conduct](https://github.com/talshi/Yerushalmit/wiki/The Team# Code of Conduct) for the project being at progress.  
 We all believed in "if it ain't broke, don't fix it". The reason we think it is relevant here is because we need to do maximum work in minimum time. We make efforts to preserve the quality of code, but one way or the other we prefer to finish the work and do code refactoring in iteration 4 as planned. Moreover, we believe in "the idea is that quality does not necessarily increase with functionality", which reinforces the idea of prefer working and less quality instead of not working and more quality.  
 Of course, we maintain on naming conversion, in order to make our code readable and understandable.  
 
