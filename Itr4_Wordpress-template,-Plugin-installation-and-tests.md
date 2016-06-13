@@ -99,6 +99,7 @@ We also made validation tests in all the forms, to make sure the user will not e
 - [Developer Manual](https://github.com/talshi/Yerushalmit/wiki/Developers-manual)
 
 #### Team's Spirit
+At the beginning ,we have used the [Code of Conduct](http://) for the project being at progress. 
 
 #### Developing Process
 The develop progress was divided into 5 iterations:
