@@ -101,5 +101,11 @@ We also made validation tests in all the forms, to make sure the user will not e
 #### Team's Spirit
 
 #### Developing Process
+The develop progress was divided into 5 iterations:
+- Iteration 0 - ZFR - Zero Feature Release. 
+- Iteration 1 - MVP - Minimum Viable Project.  
+- Iteration 2 -
+- Iteration 3 - 
+- Iteration 4 - 
 
 #### Project Reflexion
