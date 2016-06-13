@@ -96,7 +96,7 @@ We also made validation tests in all the forms, to make sure the user will not e
 #### Manuals:
 
 - [User Manual](https://github.com/talshi/Yerushalmit/wiki/User-Manual) 
-- [Developer Manual](http://)
+- [Developer Manual](https://github.com/talshi/Yerushalmit/wiki/Developers-manual)
 
 #### Team's Spirit
 
