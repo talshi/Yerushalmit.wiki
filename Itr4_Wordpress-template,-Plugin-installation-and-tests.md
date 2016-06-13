@@ -97,3 +97,9 @@ We also made validation tests in all the forms, to make sure the user will not e
 
 - [User Manual](http://) 
 - [Developer Manual](http://)
+
+#### Team's Spirit
+
+#### Developing Process
+
+#### Project Reflexion
