@@ -119,3 +119,4 @@ summery for all iteration:
 
 - For DB mangement, we wanted to use mongoDB, and to established databse. But while re-thinking we learned that we can use wordpress's database. And eventually we started using mySQL.
 - We had a problem that we didn't understand the connection between php and javascript and how it works together. It took us a long time to learn how these two languages communicate. Eventually, after a lot of effort and time we solved the problem using, among the rest , ajax.
+- At the beginning, team's coopration was a bit hard for some of the team, afterwards, we have learned how to work together as a team, and acheived great results.  
