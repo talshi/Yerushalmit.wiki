@@ -38,4 +38,4 @@ Project maintainers have the right and responsibility to remove, edit, or reject
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by opening an issue or contacting one or more of the project maintainers.
 
-This Code of Conduct is adapted from the Contributor Covenant, version 1.0.0, available from here
+This Code of Conduct is adapted from the Contributor Covenant, version 1.0.0, available from [here](http://contributor-covenant.org/version/1/0/0/)
