@@ -108,4 +108,7 @@ The develop progress was divided into 5 iterations:
 - Iteration 3 - Content, UI and Mapify.
 - Iteration 4 - Wordpress template, Plugin installation and tests.  
 
+summery for all iteration  
+- Iteration duration - each iteration took two weeks, it was enough time to finish all iteration tasks.   
+
 #### Project Reflexion
