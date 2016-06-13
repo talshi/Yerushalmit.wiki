@@ -62,6 +62,11 @@ For improvement we will mention that sometimes we over-estimated our time and so
 - Manage Map  
 ![](https://github.com/talshi/Yerushalmit/blob/master/Doc/Iteration_4/demonstration_1.png)  
 
+- website side
+![](https://github.com/talshi/Yerushalmit/raw/master/Doc/Iteration_4/2016-06-14.png) 
+![](https://github.com/talshi/Yerushalmit/raw/master/Doc/Iteration_4/2016-06-14%20(1).png)
+![](https://github.com/talshi/Yerushalmit/raw/master/Doc/Iteration_4/2016-06-14%20(2).png)
+
 ## Code Review
 
 [Server Side to Client Side (public)](https://github.com/talshi/Yerushalmit/issues/103) -When pointing the cursor on the map a logo should be shown.      
