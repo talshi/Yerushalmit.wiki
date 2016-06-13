@@ -105,7 +105,7 @@ The develop progress was divided into 5 iterations:
 - Iteration 0 - ZFR - Zero Feature Release. 
 - Iteration 1 - MVP - Minimum Viable Project.  
 - Iteration 2 - Database and Mapify Plugin.  
-- Iteration 3 - 
-- Iteration 4 - 
+- Iteration 3 - Content, UI and Mapify.
+- Iteration 4 - Wordpress template, Plugin installation and tests.  
 
 #### Project Reflexion
