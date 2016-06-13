@@ -90,3 +90,5 @@ We also made validation tests in all the forms, to make sure the user will not e
 
 - Responsive tests:
   Test the plugin in mobile - the test did not pass. There are issues we did not have time to solve. Read [Iteration Result](https://github.com/talshi/Yerushalmit/wiki/Itr4_Wordpress-template%2C-Plugin-installation-and-tests/_edit#iteration-result) for more details.
+
+## Project Summary Report
