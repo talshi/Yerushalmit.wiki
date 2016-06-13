@@ -109,15 +109,15 @@ The develop progress was divided into 5 iterations:
 - Iteration 3 - Content, UI and Mapify.
 - Iteration 4 - Wordpress template, Plugin installation and tests.  
 
-summery for all iteration:
+Summary for all iterations:
   
-- Iteration duration - each iteration took two weeks, it was enough time to finish all iteration tasks.
-- Number of iteration - the number of the iteration was enough, it enabled us to divide the main tasks into sub-tasks. Every iteration had a context, an unique milestone, that expresses a  main idea in the project.     
-- Summery-points - We set the points to a scala from 8 to 13:  8- for easy task, 10- for medium task 13- for hard task. In that way we can manage our tasks by the time we have to spend for them, and the complexity of the tasks - if there are things we should learn before comitting the changes.
-- Itreation conclusion -helped us plan our next iteration better, and learn what we've done wrong in previous iterations.      
+- Iteration Duration - each iteration took about two weeks, it was enough time to finish all iterations' tasks (it's all about manage your time right).
+- Number of iteration - the number of the iteration was enough (maybe one is extra), it enabled us to divide the main tasks into sub-tasks per iteration. Every iteration had a context, an unique milestone, that expresses a main idea in the project.     
+- Summary-points - We set the points to a scala from 8 to 13 (random numbers):  8 for easy task, 10 for medium task and 13 for hard task. In that way we can manage our tasks by the time we have to spend for them, and the complexity of the tasks - If there are things we should learn before comitting the changes.
+- Iteration conclusion - helped us to plan our next iteration better, and learn what we've done wrong in previous iterations.      
 
-#### Project Reflexion
+#### Project Reflection
 
-- For DB mangement, we wanted to use mongoDB, and to established databse. But while re-thinking we learned that we can use wordpress's database. And eventually we started using mySQL.
-- We had a problem that we didn't understand the connection between php and javascript and how it works together. It took us a long time to learn how these two languages communicate. Eventually, after a lot of effort and time we solved the problem using, among the rest , ajax.
-- At the beginning, team's coopration was a bit hard for some of the team, afterwards, we have learned how to work together as a team, and acheived great results.  
+- For DB management, we wanted to use mongoDB, and to established standalone database using No-SQL DB (which is easy to learn and fast DB). But while re-thinking we learned that we can use WordPress's database. The amount of data we expect to have is quite small, therefore we eventually started using WordPress's database (MySQL).
+- We had a problem that we did not know how to "connect" between PHP and Javascript and how it should work together. It took us a long time to learn how these two languages should communicate. Eventually, after a lot of effort and time we solved the problem using, among the rest, AJAX.
+- At the beginning, team's cooperation was a bit hard for some of the team. We made the work together to ensure everyone understand the plan. Afterwards, we divided to small teams (2-2-1) to split the work. We separated to client side and server side teams to ensure each team concentrate on specific part of the system. In this way, we achieved great results.  
