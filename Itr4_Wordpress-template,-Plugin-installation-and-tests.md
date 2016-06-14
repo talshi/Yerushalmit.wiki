@@ -20,6 +20,12 @@
 
 - Closed issues
 
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_4/close_issues.png)    
+
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_4/close_issues2.png)    
+
+![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_4/close_issues3.png)   
+
 ## Iteration Result
 We made code refactoring and now the code is organized and easy to edit.
 All the tests were passed.
