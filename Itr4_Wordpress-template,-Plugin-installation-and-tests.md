@@ -18,7 +18,7 @@
 
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_4/open_issue_3.png)
 
-- Closed issues
+- [Closed issues](https://github.com/talshi/Yerushalmit/issues?q=is%3Aissue+is%3Aclosed)
 
 ![](https://raw.githubusercontent.com/talshi/Yerushalmit/master/Doc/Iteration_4/close_issues.png)    
 
