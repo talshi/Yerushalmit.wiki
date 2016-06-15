@@ -3,7 +3,7 @@
 - Wordpress template Installation.
 - Building update DB functions.
 - Plugin final Installation.
-- Refactoring code.
+- Improving code.
 - Final Tests.
 
 ## Roles
